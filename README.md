@@ -85,12 +85,12 @@ const jinkra = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=jinkra&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=64b5f6&icon_color=81c784&text_color=e0e0e0" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=jinkra&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=64b5f6&text_color=e0e0e0" alt="Top languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jinkra&theme=github_dark" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jinkra&theme=github_dark" alt="Repositories per language" />
 
 <br/>
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=jinkra&bg_color=0D1117&color=64b5f6&line=81c784&point=64b5f6&area=true&hide_border=true&custom_title=Contribution%20Garden" alt="Contribution graph" />
+<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jinkra&theme=github_dark" alt="GitHub profile details" />
 
 </div>
 
@@ -195,7 +195,7 @@ const jinkra = {
 感谢以下项目和社区的支持与灵感：
 
 - **GitHub** — 开源代码托管平台
-- **SLATT Team** — 多元社区
+- **SLATTTeam** — 多元创作团队
 - **PaperServer** — 合作伙伴
 - 所有贡献者和支持者
 
