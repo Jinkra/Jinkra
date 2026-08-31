@@ -1,151 +1,218 @@
 <div align="center">
 
-<img src="https://github.com/jinkra.png?size=240" width="128" alt="Jinkra 的 GitHub 头像" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1a1a1a,40:64b5f6,100:81c784&text=Jinkra&fontSize=80&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Developer%20%E2%80%A2%20Photographer%20%E2%80%A2%20Creator&descSize=22&descAlignY=55&descColor=b0b0b0" alt="header" />
 
-# Jinkra
+<!-- 打字动画效果 - 渐变彩色版本 -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Nunito&weight=800&size=36&duration=4000&pause=1500&color=64b5f6&center=true&vCenter=true&width=900&height=90&lines=%E4%B8%80%E5%88%87%E5%B0%BD%E5%B1%95%E4%BA%8E%E7%83%AD%E7%88%B1%E4%B9%8B%E7%96%86;%E5%9C%A8%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%88%9B%E6%84%8F%E9%97%B4%E7%82%B9%E7%87%83;%E6%89%93%E9%80%A0%E6%9C%89%E6%84%8F%E4%B9%89%E7%9A%84%E4%BD%9C%E5%93%81" alt="typing" />
 
-### 把系统做稳，把想法做成作品
+<br/>
 
-<p>
-  <a href="https://github.com/jinkra">GitHub</a> ·
-  <a href="https://jinkra.slatt.cn">个人主页</a> ·
-  <a href="mailto:jinkra@paperserver.cn">联系我</a>
-</p>
-
-![所在地](https://img.shields.io/badge/大连-111827?style=flat-square&logo=googlemaps&logoColor=93c5fd)
-![当前状态](https://img.shields.io/badge/正在创作-16a34a?style=flat-square&logo=statuspage&logoColor=white)
-![开放合作](https://img.shields.io/badge/开放合作-2563eb?style=flat-square&logo=handshake&logoColor=white)
+<!-- 社交媒体徽章 -->
+[![GitHub followers](https://img.shields.io/github/followers/jinkra?style=flat-square&logo=github&label=Followers&labelColor=64b5f6&color=81c784&link=https://github.com/jinkra)](https://github.com/jinkra)
+[![Profile Views](https://komarev.com/ghpvc/?username=jinkra&style=flat-square&color=64b5f6&label=Views)](https://github.com/jinkra)
+[![Website](https://img.shields.io/badge/Website-jinkra.slatt.cn-64b5f6?style=flat-square&logo=internet-explorer&link=https://jinkra.slatt.cn)](https://jinkra.slatt.cn)
+[![Email](https://img.shields.io/badge/Email-jinkra%40paperserver.cn-ff7043?style=flat-square&logo=gmail)](mailto:jinkra@paperserver.cn)
 
 </div>
 
-<br />
-
-<table>
-  <tr>
-    <td width="58%" valign="top">
+---
 
 ## 关于我
 
-我是 Jinkra，一名专注于系统设计、Web 应用和开源实践的开发者，也是一名摄影师。
-
-我喜欢把复杂的问题拆开，把可靠的底层能力和清晰的视觉表达放在同一个作品里。
-
-    </td>
-    <td width="42%" valign="top">
-
-## 工作坐标
-
-```text
-领域       系统 / Web / 开源 / 影像
-偏好       清晰、可靠、可持续
-工作方式   先理解问题，再写代码
-长期方向   技术深度 × 创意表达
+```typescript
+const jinkra = {
+  name: "Jinkra",
+  location: "大连",
+  identity: ["开发者", "摄影师", "创意工作者"],
+  passion: "一切尽展于热爱之疆",
+  interests: ["摄影", "音乐", "开发", "游戏"],
+  focus: ["系统设计", "Web 应用", "开源项目", "视觉创作"],
+  philosophy: "在技术深度和创意表达间找到平衡"
+};
 ```
 
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-## 现在在做什么
+| 当前打磨 | 热爱探索 | 主要方向 |
+| :---: | :---: | :---: |
+| 高质量的代码与体验 | 摄影 • 开源 • 创意技术 | 构建有意义的产品 |
 
-| 方向 | 我关注的事情 | 入口 |
-| :--- | :--- | :---: |
-| **SLATT Team** | Minecraft 多元领域创作与社区协作 | [访问](https://slatt.cn) |
-| **PaperServer** | 面向玩家与创作者的 MC 社区服务 | [访问](https://paperserver.cn) |
-| **Web 产品** | Vue / React 体验、API 设计与工程质量 | [查看 GitHub](https://github.com/jinkra) |
-| **视觉创作** | 摄影、构图和技术与影像的交叉表达 | [个人主页](https://jinkra.slatt.cn) |
+</div>
 
-<br />
-
-## 能力地图
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-
-### 01 · 构建
-
-从数据模型到接口，再到可维护的前端交互，关注系统在真实使用中的稳定性。
-
-    </td>
-    <td width="33%" valign="top">
-
-### 02 · 打磨
-
-重视开发者体验、信息层级和细节反馈，让功能不仅能用，也容易理解。
-
-    </td>
-    <td width="33%" valign="top">
-
-### 03 · 表达
-
-用摄影和视觉叙事记录生活，也把审美带回产品设计和技术作品中。
-
-    </td>
-  </tr>
-</table>
+---
 
 ## 技术栈
 
 <div align="center">
 
-### 语言
+### 编程语言
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-64b5f6?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-81c784?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ffd54f?style=for-the-badge&logo=javascript&logoColor=000)
+![Java](https://img.shields.io/badge/Java-ff7043?style=for-the-badge&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-b39ddb?style=for-the-badge&logo=rust&logoColor=white)
 
-![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=60a5fa)
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=4ade80)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=facc15)
-![Java](https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=fb923c)
-![Rust](https://img.shields.io/badge/Rust-111827?style=for-the-badge&logo=rust&logoColor=fca5a5)
+### 前端开发
+![Vue](https://img.shields.io/badge/Vue-81c784?style=for-the-badge&logo=vue.js&logoColor=white)
+![React](https://img.shields.io/badge/React-64b5f6?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-64b5f6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-64b5f6?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### 产品与基础设施
-
-![Vue](https://img.shields.io/badge/Vue-111827?style=for-the-badge&logo=vuedotjs&logoColor=4ade80)
-![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=60a5fa)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=60a5fa)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=4ade80)
-![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=38bdf8)
-![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=f8fafc)
-![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=60a5fa)
-
-</div>
-
-## GitHub 活动
-
-<div align="center">
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jinkra&theme=github_dark" alt="GitHub 统计" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jinkra&theme=github_dark" alt="仓库语言分布" />
-
-<br />
-
-<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jinkra&theme=github_dark" alt="GitHub 资料详情" />
+### 后端与基础设施
+![Node.js](https://img.shields.io/badge/Node.js-81c784?style=for-the-badge&logo=node.js&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-64b5f6?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-b39ddb?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ff7043?style=for-the-badge&logo=git&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-81c784?style=for-the-badge&logo=mysql&logoColor=white)
 
 </div>
 
-## 连接到我
+---
 
-| 平台 | 用途 | 地址 |
-| :--- | :--- | :--- |
-| GitHub | 代码、开源项目与协作 | [github.com/jinkra](https://github.com/jinkra) |
-| Website | 个人作品与最新动态 | [jinkra.slatt.cn](https://jinkra.slatt.cn) |
-| Email | 项目交流与合作 | [jinkra@paperserver.cn](mailto:jinkra@paperserver.cn) |
-| Bilibili | 教程与创作内容 | [访问频道](https://space.bilibili.com) |
-
-<br />
+##  主要方向
 
 <div align="center">
 
-<a href="https://github.com/jinkra?tab=repositories">
-  <img src="https://img.shields.io/badge/浏览我的项目-111827?style=for-the-badge&logo=github&logoColor=white" alt="浏览我的项目" />
-</a>
-<a href="mailto:jinkra@paperserver.cn">
-  <img src="https://img.shields.io/badge/发起一次交流-2563eb?style=for-the-badge&logo=minutemailer&logoColor=white" alt="发起一次交流" />
-</a>
+| 后端系统 | Web 应用 | 开源项目 | 创意内容 |
+| :---: | :---: | :---: | :---: |
+| 构建高性能、可扩展的服务和 API，关注架构设计和代码质量 | 使用 Vue 和 React 开发用户友好的界面，遵循现代前端最佳实践 | 参与开源项目，推动技术创新和社区发展 | 摄影和多媒体创作，记录生活、探索视觉表达 |
 
-<br /><br />
+</div>
 
-![访问量](https://komarev.com/ghpvc/?username=jinkra&style=flat-square&color=2563eb&label=PROFILE+VIEWS)
+---
 
-<sub>持续构建，持续记录，持续靠近喜欢的事情。</sub>
+##  GitHub 数据
+
+<div align="center">
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jinkra&theme=github_dark" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jinkra&theme=github_dark" alt="Repositories per language" />
+
+<br/>
+
+<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jinkra&theme=github_dark" alt="GitHub profile details" />
+
+</div>
+
+---
+
+##  社区与合作
+
+<div align="center">
+
+### 友情链接
+
+| SLATT Team | PaperServer | 小雨のblog | 小柯作品站 |
+| :---: | :---: | :---: | :---: |
+| MC团队 | 纸服官方 | 小雨的主页 |  3D建模 |
+| [访问](https://slatt.cn) | [访问](https://paperserver.cn) | [访问](https://xyqaq.cn/) | [访问](https://xiaoke.slatt.cn/) |
+
+</div>
+
+---
+
+##  联系方式
+
+<div align="center">
+
+### 快速联系
+
+[![Email](https://img.shields.io/badge/邮箱-jinkra%40paperserver.cn-ff7043?style=for-the-badge)](mailto:jinkra@paperserver.cn)
+[![QQ](https://img.shields.io/badge/QQ-2838812459-64b5f6?style=for-the-badge)](tencent://message/?uin=2838812459)
+[![Feishu](https://img.shields.io/badge/飞书-Jinkra-64b5f6?style=for-the-badge&logo=feishu)](https://jinkra.slatt.cn)
+
+### 社交平台
+
+[![GitHub](https://img.shields.io/badge/GitHub-@jinkra-333?style=for-the-badge&logo=github)](https://github.com/jinkra)
+[![BiliBili](https://img.shields.io/badge/Bilibili-Bilibili-ff7043?style=for-the-badge&logo=bilibili)](https://space.bilibili.com)
+[![Tiktok](https://img.shields.io/badge/Tiktok-抖音-ff0000?style=for-the-badge&logo=tiktok)](https://www.douyin.com/user/MS4wLjABAAAAVrYsqwsJpY1b8cSRvV8iFSIjPEhvbpkf_X51kk2-jQU?from_tab_name=main)
+
+### 个人主页
+
+[![Website](https://img.shields.io/badge/个人主页-jinkra.slatt.cn-64b5f6?style=for-the-badge)](https://jinkra.slatt.cn)
+
+</div>
+
+---
+
+##  当前关注
+
+<div align="center">
+
+| 系统设计 | 开发者体验 | 开源贡献 | 视觉叙事 |
+| :---: | :---: | :---: | :---: |
+| 构建健壮、可扩展的架构 | 打造愉悦的开发工具和框架 | 参与有意义的项目 | 融合摄影与技术的表达方式 |
+
+</div>
+
+---
+
+## 个人信念
+
+<div align="center">
+
+> 把喜欢的事情认真做好，每天进步一点点。
+
+> 在热爱中发现无限可能，在坚持中成就梦想。
+
+> 技术是工具，创意是灵魂，两者结合才能改变世界。
+
+> 不是所有的牺牲都值得，但所有的坚持都有意义。
+
+</div>
+
+---
+
+##  项目与成就
+
+<details open>
+<summary><strong>点击展开我的主要项目和成就</strong></summary>
+
+### 上线项目
+- **SLATT Team** — Minecraft多元领域创作团队
+- **PaperServer** — 纸服社区-一个MC粉丝服务器
+- **多个资源中心和知识库体系** 
+- 多个前端和后端开发项目
+
+### 技术贡献
+- 参与开源生态建设
+- 撰写技术博客文章
+- 制作编程教程视频
+
+### 创意作品
+- 摄影作品集和视觉创作
+- 多媒体内容创作
+- 设计和视觉表达
+
+</details>
+
+---
+
+## 特别感谢
+
+<div align="center">
+
+感谢以下项目和社区的支持与灵感：
+
+- **GitHub** — 开源代码托管平台
+- **SLATT Team** — 多元社区
+- **PaperServer** — 合作伙伴
+- 所有贡献者和支持者
+
+---
+
+<br/>
+
+### 访问统计
+
+![Profile Views](https://komarev.com/ghpvc/?username=jinkra&style=flat-square&color=64b5f6&label=Total%20Views)
+
+<br/>
+
+<p><strong>欢迎来到我的 GitHub！</strong></p>
+
+<p style="color: #888; font-size: 13px;">用心打磨 • 定期更新 • 持续学习</p>
+
+<sub>Made with passion by Jinkra · Last updated 2026 · Always improving</sub>
 
 </div>
