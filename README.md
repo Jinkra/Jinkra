@@ -37,13 +37,13 @@
 <a href="https://github.com/Jinkra/Jinkra-MC-DevLoop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-devloop-dark.svg"><img src="assets/work-devloop-light.svg" alt="MC DevLoop：Minecraft 开发热重载和自动化测试"></picture></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-shots-dark.svg"><img src="assets/title-shots-light.svg" alt="实机画面"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-shots-dark.svg"><img src="assets/title-shots-light.svg" alt="持续更新"></picture></h2>
 
 <p align="center">
 <a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-jmsl-dark.svg"><img src="assets/shot-jmsl-light.svg" alt="JMSL：把子服放进文件夹，点一次，群组服就搭好了"></picture></a>
-<a href="https://github.com/Jinkra/jinkra-firework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-firework-dark.svg"><img src="assets/shot-firework-light.svg" alt="JinkraFireworks 的烟花秀网页编辑器"></picture></a>
-<a href="https://github.com/Jinkra/JinkraDanmaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-danmaku-dark.svg"><img src="assets/shot-danmaku-light.svg" alt="Jinkra 弹幕姬在游戏里的弹幕样式设置"></picture></a>
-<a href="https://github.com/Jinkra/JinkraMineShader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-shader-dark.svg"><img src="assets/shot-shader-light.svg" alt="JinkraMineShader 在 Blender 里渲染的白天场景"></picture></a>
+<a href="https://github.com/Jinkra/jinkra-firework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-firework-dark.svg"><img src="assets/shot-firework-light.svg" alt="JinkraFireworks：在时间线上编排一场烟花秀"></picture></a>
+<a href="https://github.com/Jinkra/JinkraDanmaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-danmaku-dark.svg"><img src="assets/shot-danmaku-light.svg" alt="Jinkra 弹幕姬：边玩边看，直播弹幕进游戏"></picture></a>
+<a href="https://github.com/Jinkra/JinkraMineShader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-shader-dark.svg"><img src="assets/shot-shader-light.svg" alt="JinkraMineShader：把 MC 光影包搬进 Blender"></picture></a>
 </p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-repos-dark.svg"><img src="assets/title-repos-light.svg" alt="全部项目"></picture></h2>

@@ -150,7 +150,7 @@ def legend(mode):
 
 
 # ---------- 章节标题和页尾 ----------
-SECTIONS = [('about', '关于我', '#6cb84a'), ('works', '代表作品', '#4aa3ea'), ('shots', '实机画面', '#8f6be0'), ('repos', '全部项目', '#f2933d'),
+SECTIONS = [('about', '关于我', '#6cb84a'), ('works', '代表作品', '#4aa3ea'), ('shots', '持续更新', '#8f6be0'), ('repos', '全部项目', '#f2933d'),
             ('tools', '快捷栏', '#25c9c4'), ('friends', '一起玩的朋友', '#e5533d')]
 def section(key, title, accent, mode):
     w, h, t = 66 + len(title) * 26, 48, UI[mode]
@@ -176,8 +176,8 @@ def footer(mode):
 
 
 # ---------- 图片卡 ----------
-SHOTS = [('shot-jmsl', '一键部署群组服', 'JMSL'), ('shot-firework', '烟花秀网页编辑器', 'JinkraFireworks'),
-         ('shot-danmaku', '游戏内弹幕样式设置', 'Jinkra 弹幕姬'), ('shot-shader', 'Blender 里的光影效果', 'JinkraMineShader')]
+SHOTS = [('shot-jmsl', '一键部署群组服', 'JMSL'), ('shot-firework', '编排 MC 烟花秀', 'JinkraFireworks'),
+         ('shot-danmaku', '直播弹幕进游戏', 'Jinkra 弹幕姬'), ('shot-shader', 'Blender 加载光影包', 'JinkraMineShader')]
 def shot(name, title, sub, mode):
     w, h, t = 420, 282, UI[mode]
     save(f'{name}-{mode}', w, h, f'<defs><clipPath id="c"><path d="{box(2, 2, w - 4, h - 4)}"/></clipPath></defs><path d="{box(0, 0, w, h)}" fill="{t["line"]}"/>'
