@@ -13,7 +13,7 @@
 <a href="https://github.com/Jinkra?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repos-dark.svg"><img src="assets/btn-repos-light.svg" alt="全部仓库"></picture></a>
 </p>
 
-## 关于我
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" alt="关于我"></picture></h2>
 
 你好，我是 Jinkra，也叫金坷垃，坐标大连。现在在做 Minecraft 插件和模组开发，服务器运维，也做 Windows 桌面工具。不写代码的时候，多半在拍照、听歌或者打游戏。
 
@@ -24,7 +24,7 @@
 
 <p align="center"><sub>小金同学是 Jinkra 原创的角色形象，未经授权请勿使用或改编。</sub></p>
 
-## 代表作品
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-works-dark.svg"><img src="assets/title-works-light.svg" alt="代表作品"></picture></h2>
 
 <p align="center">
 <a href="https://github.com/Jinkra/XJ-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-agent-dark.svg"><img src="assets/work-agent-light.svg" alt="小金同学：住在 Windows 桌面上的 Live2D 编程伙伴"></picture></a>
@@ -37,7 +37,7 @@
 <a href="https://github.com/Jinkra/Jinkra-MC-DevLoop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-devloop-dark.svg"><img src="assets/work-devloop-light.svg" alt="MC DevLoop：Minecraft 开发热重载和自动化测试"></picture></a>
 </p>
 
-## 实机画面
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-shots-dark.svg"><img src="assets/title-shots-light.svg" alt="实机画面"></picture></h2>
 
 <p align="center">
 <a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-jmsl-dark.svg"><img src="assets/shot-jmsl-light.svg" alt="JMSL：把子服放进文件夹，点一次，群组服就搭好了"></picture></a>
@@ -46,57 +46,38 @@
 <a href="https://github.com/Jinkra/JinkraMineShader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-shader-dark.svg"><img src="assets/shot-shader-light.svg" alt="JinkraMineShader 在 Blender 里渲染的白天场景"></picture></a>
 </p>
 
-## 全部项目
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-repos-dark.svg"><img src="assets/title-repos-light.svg" alt="全部项目"></picture></h2>
 
-### 开服与直播
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/legend-dark.svg"><img src="assets/legend-light.svg" alt="分类：橙色是开服与直播，蓝色是群组服，绿色是运行与监控，红色是玩法与管理，紫色是其他"></picture></p>
 
 <p align="center">
 <a href="https://github.com/Jinkra/Minecraft-ServerUpdateSync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-updatesync-dark.svg"><img src="assets/more-updatesync-light.svg" alt="ServerUpdateSync：客户端和服务端资源同步"></picture></a>
 <a href="https://github.com/Jinkra/JinkraDanmaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-danmaku-dark.svg"><img src="assets/more-danmaku-light.svg" alt="Jinkra 弹幕姬：直播弹幕进 MC 聊天框"></picture></a>
-</p>
-
-### 群组服
-
-<p align="center">
 <a href="https://github.com/Jinkra/JinkraChat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-chat-dark.svg"><img src="assets/more-chat-light.svg" alt="JinkraChat：跨服聊天、私聊和头像"></picture></a>
 <a href="https://github.com/Jinkra/JinkraLobby"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-lobby-dark.svg"><img src="assets/more-lobby-light.svg" alt="JinkraLobby：统一的回大厅指令"></picture></a>
 <a href="https://github.com/Jinkra/JinkraOpen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-open-dark.svg"><img src="assets/more-open-light.svg" alt="JinkraOpen：NPC 显示子服状态并送服"></picture></a>
 <a href="https://github.com/Jinkra/JinkraGate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-gate-dark.svg"><img src="assets/more-gate-light.svg" alt="JinkraGate：到开放时间才让玩家进"></picture></a>
 <a href="https://github.com/Jinkra/Jinkra-Cross-server-sync-plug-in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-sync-dark.svg"><img src="assets/more-sync-light.svg" alt="跨服数据同步：同步玩家数据，自动备份"></picture></a>
 <a href="https://github.com/Jinkra/JinkraLittleSkin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-skin-dark.svg"><img src="assets/more-skin-light.svg" alt="JinkraLittleSkin：离线服皮肤兜底"></picture></a>
-</p>
-
-### 运行与监控
-
-<p align="center">
 <a href="https://github.com/Jinkra/JinkraTune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-tune-dark.svg"><img src="assets/more-tune-light.svg" alt="JinkraTune：卡顿时自动降低视距"></picture></a>
 <a href="https://github.com/Jinkra/JinkraLoad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-load-dark.svg"><img src="assets/more-load-light.svg" alt="JinkraLoad：在 TAB 里显示服务器负载"></picture></a>
 <a href="https://github.com/Jinkra/JinkraTabSlim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-tabslim-dark.svg"><img src="assets/more-tabslim-light.svg" alt="JinkraTabSlim：给 TAB 省带宽，自动分栏"></picture></a>
 <a href="https://github.com/Jinkra/JinkraSysInfo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-sysinfo-dark.svg"><img src="assets/more-sysinfo-light.svg" alt="JinkraSysInfo：整机内存、时间和倒计时"></picture></a>
 <a href="https://github.com/Jinkra/JinkraConsole"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-console-dark.svg"><img src="assets/more-console-light.svg" alt="JinkraConsole：本机程序给代理发命令"></picture></a>
 <a href="https://github.com/Jinkra/Jinkra-VPN-management-plug-in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-vpn-dark.svg"><img src="assets/more-vpn-light.svg" alt="Jinkra VPN：识别用 VPN 进服的玩家"></picture></a>
-</p>
-
-### 玩法与管理
-
-<p align="center">
 <a href="https://github.com/Jinkra/SLATT_Bingo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-bingo-dark.svg"><img src="assets/more-bingo-light.svg" alt="SLATT Bingo：Minecraft 组队宾果插件"></picture></a>
 <a href="https://github.com/Jinkra/JinkraMaps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-maps-dark.svg"><img src="assets/more-maps-light.svg" alt="JinkraMaps：提前生成 Bingo 地图"></picture></a>
 <a href="https://github.com/Jinkra/JinkraCreative"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-creative-dark.svg"><img src="assets/more-creative-light.svg" alt="JinkraCreative：创造服安全限制"></picture></a>
 <a href="https://github.com/Jinkra/JinkraFilter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-filter-dark.svg"><img src="assets/more-filter-light.svg" alt="JinkraFilter：脏话打码，敏感词拦截"></picture></a>
 <a href="https://github.com/Jinkra/JinkraPVPban"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-pvpban-dark.svg"><img src="assets/more-pvpban-light.svg" alt="JinkraPVPban：PVP 管理"></picture></a>
 <a href="https://github.com/Jinkra/MinrcraftTerrainGenerator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-terrain-dark.svg"><img src="assets/more-terrain-light.svg" alt="地形生成器：调参数生成特殊地形"></picture></a>
-</p>
-
-### 其他作品
-
-<p align="center">
 <a href="https://github.com/Jinkra/DuTeam-AgeLens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-agelens-dark.svg"><img src="assets/more-agelens-light.svg" alt="AgeLens 适老镜：网站适老化评审和整改"></picture></a>
 <a href="https://github.com/Jinkra/Jinkra-Voiceover-Roulette"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-roulette-dark.svg"><img src="assets/more-roulette-light.svg" alt="音效轮盘：把音效送进游戏语音"></picture></a>
 <a href="https://github.com/Jinkra/claude-global-memory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-memory-dark.svg"><img src="assets/more-memory-light.svg" alt="claude-global-memory：Claude 全局设置和监控"></picture></a>
+<a href="https://github.com/Jinkra?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-repos-dark.svg"><img src="assets/more-repos-light.svg" alt="还有更多：去看全部仓库"></picture></a>
 </p>
 
-## 快捷栏
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-tools-dark.svg"><img src="assets/title-tools-light.svg" alt="快捷栏"></picture></h2>
 
 <p align="center">
 <img src="assets/hotbar.svg" width="100%" alt="快捷栏：Java、Kotlin、Python、JavaScript、TypeScript、Vue、Rust、C++、Linux">
@@ -104,7 +85,7 @@
 
 <p align="center">背包里还有 React、Node.js、Tailwind CSS、MySQL、Redis、Docker、Nginx 和 Git</p>
 
-## 一起玩的朋友
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-friends-dark.svg"><img src="assets/title-friends-light.svg" alt="一起玩的朋友"></picture></h2>
 
 <p align="center">
 <a href="https://slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-slatt-dark.svg"><img src="assets/friend-slatt-light.svg" alt="SLATT Team：Minecraft 多元领域创作团队"></picture></a>
@@ -114,5 +95,9 @@
 </p>
 
 想合作或者聊聊，发邮件到 [jinkra@paperserver.cn](mailto:jinkra@paperserver.cn)，或者加 QQ `2838812459`。
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt=""></picture>
+</p>
 
 <p align="center"><sub>切换 GitHub 的深浅色主题，岛上的白天和黑夜也会跟着换。</sub></p>

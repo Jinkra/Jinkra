@@ -1,6 +1,7 @@
 """生成网站横幅、按钮、项目卡片和图片卡：python3 assets/cards.py（只用标准库）"""
 import base64
-from build import ICONS, OUT, View, draw, hexc, item, rgb, n
+from build import ICONS, OUT, item
+from icons import ICONS as SMALL
 
 FONT = '-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif'
 UI = {
@@ -30,6 +31,7 @@ def save(name, w, h, body, css='', gap=6):
         f"<style>text{{font-family:{FONT}}}{css}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>"
         f'{body}</svg>', encoding='utf-8')
 
+EDGE = '.v path{stroke-width:.4;stroke-linejoin:round}'
 FLOAT = '.v path{stroke-width:.5;stroke-linejoin:round}.v{animation:f 3.6s ease-in-out infinite alternate}@keyframes f{from{transform:translateY(-3px)}to{transform:translateY(3px)}}'
 
 
@@ -51,7 +53,7 @@ def banner(name, w, h, scene, title, sub, btn):
 
 # ---------- 小按钮 ----------
 def button(name, label, color, mode):
-    w, h, t = 206, 54, UI[mode]
+    w, h, t = 208, 54, UI[mode]
     save(f'btn-{name}-{mode}', w, h,
          f'<path d="{box(0, 0, w, h, 3)}" fill="{t["line"]}"/><path d="{box(2, 2, w - 4, h - 4, 3)}" fill="{t["bg"]}"/>'
          f'<path d="M20 21h12v12H20z" fill="{color}"/><path d="M20 21h12v3H20z" fill="#fff" opacity=".45"/>'
@@ -126,19 +128,51 @@ MORE = {
                 ('sysinfo', 'JinkraSysInfo', '整机内存、时间和倒计时'), ('console', 'JinkraConsole', '本机程序给代理发命令'), ('vpn', 'Jinkra VPN', '识别用 VPN 进服的玩家')],
     '#e5533d': [('bingo', 'SLATT Bingo', '组队宾果，先连成线获胜'), ('maps', 'JinkraMaps', '提前生成 Bingo 地图'), ('creative', 'JinkraCreative', '创造服防火、防爆、限红石'), ('filter', 'JinkraFilter', '脏话打码，敏感词拦截'),
                 ('pvpban', 'JinkraPVPban', 'PVP 管理'), ('terrain', '地形生成器', '调参数生成特殊地形')],
-    '#8f6be0': [('agelens', 'AgeLens 适老镜', '网站适老化评审和整改'), ('roulette', '音效轮盘', '长按热键，把音效送进语音'), ('memory', 'claude-global-memory', 'Claude 全局设置和监控')],
+    '#8f6be0': [('agelens', 'AgeLens 适老镜', '网站适老化评审和整改'), ('roulette', '音效轮盘', '长按热键，把音效送进语音'), ('memory', 'claude-global-memory', 'Claude 全局设置和监控'), ('repos', '还有更多', '去看全部仓库')],
 }
 
 def chip(key, name, desc, accent, mode):
-    w, h, t = 277, 68, UI[mode]
-    v = View(0, 0, 17)
-    cx, cy = v.at(.5, .5, .5)
-    v.ox, v.oy = 34 - cx, 34 - cy
-    cube = ''.join(s for _, s in draw(v, {(0, 0, 0): 'x'}, lambda m, side, *_: hexc([c * {'t': 1.12, 'f': .95, 'l': .72}[side] for c in rgb(accent)])))
+    w, h, t = 278, 68, UI[mode]
     save(f'more-{key}-{mode}', w, h,
-         f'<path d="{box(0, 0, w, h, 3)}" fill="{t["line"]}"/><path d="{box(2, 2, w - 4, h - 4, 3)}" fill="{t["bg"]}"/>'
-         f'<path d="M12 12h44v44H12z" fill="{t["slot"]}"/><path d="M12 12h44v3H15v41h-3z" fill="{t["edge"]}"/>{cube}'
-         + text(68, 31, name, 16, t['title'], 700) + text(68, 52, desc, 13, t['text']))
+         f'<defs><clipPath id="c"><path d="{box(2, 2, w - 4, h - 4, 3)}"/></clipPath></defs><path d="{box(0, 0, w, h, 3)}" fill="{t["line"]}"/>'
+         f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{t["bg"]}"/><rect width="62" height="{h}" fill="{t["slot"]}"/>'
+         f'<rect width="62" height="{h}" fill="{accent}" opacity=".2"/><rect y="{h - 6}" width="62" height="6" fill="{accent}"/></g>'
+         f'<g class="v">{item(SMALL[key], 4, 32, 32)}</g>'
+         + text(74, 31, name, 16, t['title'], 700) + text(74, 52, desc, 13, t['text']), EDGE)
+
+def legend(mode):
+    """全部项目的分类图例，颜色对应卡片左侧的色块"""
+    t, x, b = UI[mode], 2, []
+    for accent, label in zip(MORE, ('开服与直播', '群组服', '运行与监控', '玩法与管理', '其他')):
+        b.append(f'<path d="M{x} 5h12v12H{x}z" fill="{accent}"/>' + text(x + 17, 16, label, 13, t['tag'], 600))
+        x += 17 + len(label) * 13 + 14
+    save(f'legend-{mode}', x - 12, 22, ''.join(b))
+
+
+# ---------- 章节标题和页尾 ----------
+SECTIONS = [('about', '关于我', '#6cb84a'), ('works', '代表作品', '#4aa3ea'), ('shots', '实机画面', '#8f6be0'), ('repos', '全部项目', '#f2933d'),
+            ('tools', '快捷栏', '#25c9c4'), ('friends', '一起玩的朋友', '#e5533d')]
+def section(key, title, accent, mode):
+    w, h, t = 66 + len(title) * 26, 48, UI[mode]
+    save(f'title-{key}-{mode}', w, h,
+         f'<path d="{box(0, 0, 48, 48, 3)}" fill="{accent}" opacity=".24"/><path d="M9 45h30v3H9z" fill="{accent}"/>'
+         f'<g class="v">{item(SMALL[key], 3.9, 24, 23)}</g>' + text(62, 34, title, 25, t['title'], 800), EDGE, 0)
+
+def footer(mode):
+    """页尾：接着头图的那片海，往下是沙地和海草"""
+    w, h, night = 846, 92, mode == 'dark'
+    sea = ['#1d3a70', '#17305e', '#12264c'] if night else ['#6cc3ea', '#4aa9dc', '#3390c8']
+    sand, weed = ('#4c5263', '#2f5a34') if night else ('#efd9a0', '#57a344')
+    b = [f'<defs><clipPath id="c"><path d="{box(0, 0, w, h)}"/></clipPath></defs><g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{sea[0]}"/>']
+    b += [f'<path class="w" style="animation-delay:-{i}s" d="M-40 {14 + i * 22}' + ''.join(f'h20v{-5 if j % 2 else 5}' for j in range(48)) + f'V{h}H-40z" fill="{sea[i + 1]}"/>' for i in range(2)]
+    b.append('<path d="M0 92' + ''.join(f'V{80 - (i * 7 + i // 3) % 4 * 4}h18' for i in range(47)) + f'V92z" fill="{sand}"/>')
+    b += [f'<path d="M{x} 82v-12h6v-12h6v-{8 + x % 3 * 6}h6v{20 + x % 3 * 6}h-6v12z" fill="{weed}"/>' for x in (46, 78, 250, 402, 588, 734, 790)]
+    for i, (x, y, c) in enumerate(((150, 40, '#f2933d'), (330, 56, '#ffd34d'), (520, 38, '#e5533d'), (676, 54, '#f6f4ee'))):
+        b.append(f'<g class="fish" style="animation-delay:-{i * 1.7}s"><path d="M{x} {y}h6v5h4v-5h18v4h5v7h-5v4h-18v-5h-4v5h-6z" fill="{c}"/><path d="M{x + 25} {y + 4}h3v3h-3z" fill="#1b2130"/></g>')
+    b.append('</g>')
+    save(f'footer-{mode}', w, h, ''.join(b),
+         '.w{animation:w 5s steps(10) infinite alternate}@keyframes w{to{transform:translateX(38px)}}'
+         '.fish{animation:s 7s ease-in-out infinite alternate}@keyframes s{to{transform:translate(46px,-5px)}}', 0)
 
 
 # ---------- 图片卡 ----------
@@ -171,7 +205,9 @@ if __name__ == '__main__':
     banner('site', 846, 116, (190, -3, 656, 258), (34, 54, 24), (35, 84, 16), (300, 32, 20))
     banner('site-mobile', 420, 190, (-165, -10, 663, 260), (24, 52, 26), (25, 82, 16), (27, 112, 21))
     for mode in UI:
-        about(mode)
+        about(mode); legend(mode); footer(mode)
+        for a in SECTIONS:
+            section(*a, mode)
         for a in (('bilibili', '哔哩哔哩', '#fb7299'), ('douyin', '抖音', '#25c9c4'), ('mail', '发邮件', '#f2933d'), ('repos', '全部仓库', '#6cb84a')):
             button(*a, mode)
         for i, a in enumerate(WORKS):
