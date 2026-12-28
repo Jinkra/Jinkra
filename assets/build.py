@@ -82,7 +82,7 @@ def island():
             if edge + noise(x, z) * .22 > 1.02:
                 continue
             cells[x, -1, z] = 'sand' if edge + noise(z, x) * .25 > .72 else 'grass'
-    for x, z in ((-3, -2), (40, 5)):                       # 树
+    for x, z in ((-3, -2), (45, 3)):                       # 树
         for y in range(3):
             cells[x, y, z] = 'log'
         for dx in (-1, 0, 1):
@@ -91,17 +91,6 @@ def island():
                 if not (dx and dz):
                     cells[x + dx, 4, z + dz] = 'leaf'
         cells[x, 5, z] = 'leaf'
-    for y in range(9):                                                # 灯塔
-        for dx in range(3):
-            for dz in range(3):
-                if y == 7:
-                    m = 'glass'
-                elif y == 8:
-                    m = 'dark'
-                else:
-                    m = 'red' if y // 2 % 2 else 'white'
-                cells[41 + dx, y, dz - 1] = m
-    cells[42, 9, 0] = 'red'
     return cells
 
 def letters():
@@ -140,6 +129,37 @@ def cat():
     box('cream', (2, 7), (2, 6), (4, 6)); box('camblue', (2, 3), (2, 4), (4, 6))   # 相机
     box('red', (3, 6), (2, 5), (6, 7)); cells[4, 3, 6] = 'dark'
     box('black', (1, 2), (2, 4), (4, 6)); box('black', (7, 8), (2, 4), (4, 6))
+    return cells
+
+def tower():
+    """灯塔，用半格方块：石头基座、往上收的红白塔身、平台、玻璃灯室和红尖顶"""
+    cells = {}
+    def layer(y, m, inset, size=6):
+        for x in range(inset, size - inset):
+            for z in range(inset, size - inset):
+                cells[x, y, z] = m
+    for y in range(2):
+        layer(y, 'stone', 0)
+    for y in range(2, 14):
+        m = 'red' if (y - 2) // 3 % 2 else 'white'
+        layer(y, m, 1)
+        if y >= 8:                                                     # 上半截削掉四角，显得更细
+            for x in (1, 4):
+                for z in (1, 4):
+                    cells.pop((x, y, z), None)
+    layer(14, 'dark', 0)                                               # 平台
+    for y in (15, 16, 17):
+        layer(y, 'glass', 1)
+        for x in (1, 4):
+            for z in (1, 4):
+                cells[x, y, z] = 'dark'
+    layer(18, 'red', 0)
+    layer(19, 'red', 1)
+    layer(20, 'red', 2)
+    cells[2, 21, 3] = 'dark'
+    for y in (2, 3):                                                   # 门和窗
+        cells[2, y, 4] = cells[3, y, 4] = 'dark'
+    cells[2, 6, 4] = cells[3, 10, 4] = 'glass'
     return cells
 
 THEME = {
@@ -186,14 +206,17 @@ def hero(mode):
          '.r{opacity:0;animation:rise 9s ease-out infinite both}'
          '@keyframes rise{0%{transform:translateY(var(--h));opacity:0}1%{opacity:1}9%{opacity:1}'
          '11%,100%{transform:none;opacity:0}}'
-         '.beam{animation:beam 10s ease-in-out infinite;transform-box:fill-box}'
-         '@keyframes beam{0%,100%{transform:scaleX(1);opacity:.5}50%{transform:scaleX(.12);opacity:.95}}'
+         '.beam{animation:beam 9s ease-in-out infinite}'
+         '@keyframes beam{0%,100%{transform:scale(1);opacity:.85}38%{transform:scale(.55,.7);opacity:.5}50%{transform:scale(.3,.5);opacity:0}62%{transform:scale(.55,.7);opacity:.5}}'
+         '.lamp{animation:lamp 9s ease-in-out infinite}@keyframes lamp{0%,100%{opacity:.55}50%{opacity:1}}'
          '.cl{animation:cloud 60s linear infinite alternate}@keyframes cloud{to{transform:translateX(130px)}}'
          '.g{animation:gull 9s ease-in-out infinite alternate}@keyframes gull{to{transform:translate(70px,-22px)}}'
          '@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>',
          f'<defs><clipPath id="c"><rect y="{TOP}" width="{W}" height="{SHOW}" rx="18"/></clipPath>'
          '<radialGradient id="glow"><stop stop-color="#ffb84d" stop-opacity=".42"/>'
          '<stop offset="1" stop-color="#ffb84d" stop-opacity="0"/></radialGradient>'
+         '<radialGradient id="lg"><stop stop-color="#fff0c0" stop-opacity=".8"/><stop offset=".35" stop-color="#ffd98a" stop-opacity=".35"/>'
+         '<stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>'
          '<linearGradient id="bl" x1="1" x2="0"><stop stop-color="#ffe9a8" stop-opacity=".6"/>'
          '<stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient>'
          '<linearGradient id="br"><stop stop-color="#ffe9a8" stop-opacity=".6"/>'
@@ -275,6 +298,10 @@ def hero(mode):
             c = color(rnd.choice(('flower', 'white', 'red', 'leaf')), 'f', x, 0, z)
             px, py = v.at(x + .5, 0, z + .5)
             placed.append(((x, 0, z), rect(px - 2, py - 9, 3, 9, color('leaf', 'f', x, 0, z)) + rect(px - 5, py - 14, 9, 7, c)))
+    tx, ty = v.at(41, 0, -1)
+    dim = (1.5, 1.38, 1.12) if night else (1, 1, 1)
+    body = ''.join(s for _, s in draw(View(tx, ty, v.u), tower(), lambda m, side, x, y, z: hexc([c * (1 if m == 'glass' else d) for c, d in zip(rgb(color(m, side, 48, y, z)), dim)]), .5))
+    placed.append(((41, 0, 1.5), body))
     placed.sort(key=lambda t: (t[0][2], -t[0][0], t[0][1]))
     back = [s for p, s in placed if p[2] < 0]
     front = [s for p, s in placed if p[2] >= 0]
@@ -282,7 +309,15 @@ def hero(mode):
     if night:
         cx, cy = v.at(19, 3, 0)
         o.append(f'<ellipse cx="{n(cx)}" cy="{n(cy)}" rx="560" ry="190" fill="url(#glow)" transform="rotate(-8 {n(cx)} {n(cy)})"/>')
+    if night:                                                          # 光束从灯室中心射出，画在字母和塔身后面
+        lx, ly = v.at(42.5, 8.25, .5)
+        at = f'style="transform-origin:{n(lx)}px {n(ly)}px"'
+        o.append(f'<path class="beam" {at} d="M{n(lx)} {n(ly - 7)}L{n(lx - 560)} {n(ly - 46)}v92L{n(lx)} {n(ly + 7)}z" fill="url(#bl)"/>'
+                 f'<path class="beam" {at} d="M{n(lx)} {n(ly - 7)}L{n(lx + 420)} {n(ly - 36)}v72L{n(lx)} {n(ly + 7)}z" fill="url(#br)"/>')
     o += front
+    if night:
+        lx, ly = v.at(42.5, 8.25, 1.5)
+        o.append(f'<circle class="lamp" cx="{n(lx)}" cy="{n(ly)}" r="62" fill="url(#lg)"/>')
 
     # 猫：用更小的方块；夜里先垫一层亮边，免得黑猫融进背景
     k, (px, py) = .3, v.at(30.3, 0, 5.2)
@@ -296,10 +331,6 @@ def hero(mode):
         o.append(f'<path class="tail" d="{tail}" {rim}/><path d="{shape}" {rim}/>')
     o.append(f'<path class="tail" d="{tail}" fill="{fur}"/>{body}')
 
-    if night:                                                          # 灯塔光束
-        lx, ly = v.at(42.5, 7.5, .5)
-        o.append(f'<path class="beam" style="transform-origin:100% 50%" d="M{n(lx)} {n(ly - 8)}L{n(lx - 620)} {n(ly - 74)}v112L{n(lx)} {n(ly + 8)}z" fill="url(#bl)"/>'
-                 f'<path class="beam" style="transform-origin:0 50%" d="M{n(lx)} {n(ly - 8)}L{W + 60} {n(ly - 44)}v88L{n(lx)} {n(ly + 8)}z" fill="url(#br)"/>')
     o.append('</g></svg>')
     (OUT / f'hero-{mode}.svg').write_text(''.join(o), encoding='utf-8')
 

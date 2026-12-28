@@ -38,9 +38,9 @@ def banner(name, w, h, scene, title, sub, btn):
     """scene: 背景图 (x, y, 宽, 高)；title/sub/btn: (x, y, 字号)"""
     bx, by, bs = btn
     bw, bh = bs * 10, bs * 2.6
-    b = [f'<defs><clipPath id="c"><path d="{box(0, 0, w, h)}"/></clipPath><linearGradient id="s"><stop stop-color="#0b1c44" stop-opacity=".95"/>'
-         '<stop offset=".5" stop-color="#0b1c44" stop-opacity=".72"/><stop offset=".78" stop-color="#0b1c44" stop-opacity=".05"/></linearGradient></defs>',
-         f'<g clip-path="url(#c)">{image("site", *scene)}<rect width="{w}" height="{h}" fill="#0a1238" opacity=".18"/><rect width="{w}" height="{h}" fill="url(#s)"/></g>',
+    b = [f'<defs><clipPath id="c"><path d="{box(0, 0, w, h)}"/></clipPath><linearGradient id="s"><stop offset=".23" stop-color="#0b1c44"/>'
+         '<stop offset=".5" stop-color="#0b1c44" stop-opacity=".66"/><stop offset=".76" stop-color="#0b1c44" stop-opacity=".05"/></linearGradient></defs>',
+         f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="#0b1c44"/>{image("site", *scene)}<rect width="{w}" height="{h}" fill="#0a1238" opacity=".18"/><rect width="{w}" height="{h}" fill="url(#s)"/></g>',
          text(title[0], title[1], '一切尽展于热爱之疆', title[2], '#fff', 800), text(sub[0], sub[1], 'jinkra.slatt.cn', sub[2], '#ffd98a', 600, ' letter-spacing="1"'),
          f'<path d="M{bx - 3} {by - 3}h{bw + 6}v{bh + 6:g}h-{bw + 6}z" fill="#0a1026"/><path d="M{bx} {by}h{bw}v{bh:g}h-{bw}z" fill="#f2643d"/>'
          f'<path d="M{bx} {by}h{bw}v4H{bx + 4}v{bh - 4:g}h-4z" fill="#ff9a78"/><path d="M{bx + bw} {by}v{bh:g}H{bx}v-4h{bw - 4}V{by}z" fill="#b8401f"/>',
@@ -168,8 +168,8 @@ def friend(key, name, desc, host, skies, mode):
 
 
 if __name__ == '__main__':
-    banner('site', 846, 116, (0, -8, 846, 332), (34, 54, 24), (35, 84, 16), (300, 32, 20))
-    banner('site-mobile', 420, 190, (-240, -10, 663, 260), (24, 52, 26), (25, 82, 16), (27, 112, 21))
+    banner('site', 846, 116, (190, -3, 656, 258), (34, 54, 24), (35, 84, 16), (300, 32, 20))
+    banner('site-mobile', 420, 190, (-165, -10, 663, 260), (24, 52, 26), (25, 82, 16), (27, 112, 21))
     for mode in UI:
         about(mode)
         for a in (('bilibili', '哔哩哔哩', '#fb7299'), ('douyin', '抖音', '#25c9c4'), ('mail', '发邮件', '#f2933d'), ('repos', '全部仓库', '#6cb84a')):
