@@ -14,7 +14,7 @@
 </p>
 
 ## 关于我
-[![Starred on StarSwap](https://www.fenriryt.me/badge/jinkra)](https://www.fenriryt.me/u/jinkra?ref=badge)
+
 你好，我是 Jinkra，也叫金坷垃，坐标大连。现在在做 Minecraft 插件和模组开发，服务器运维，也做 Windows 桌面工具。不写代码的时候，多半在拍照、听歌或者打游戏。
 
 <p align="center">
