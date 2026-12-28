@@ -149,6 +149,7 @@ THEME = {
                   sea=['#3f9fd6', '#3492cb', '#2a84bf'], shallow='#6fcfe0', foam='#e9fbff', wave='#8fd4ee'),
 }
 W, H, HORIZON = 1280, 600, 318
+TOP, SHOW = 74, 492          # 只取画面中段，让主视觉矮一些
 
 def hero(mode):
     night, T, v = mode == 'dark', THEME[mode], View(150, 440, 22.6)
@@ -170,7 +171,7 @@ def hero(mode):
             amb = [a + c * g * k for a, c, k in zip(amb, base, (1, .72, .34))]
         return hexc(amb)
 
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" '
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {TOP} {W} {SHOW}" role="img" '
          f'aria-label="用方块搭成的 JINKRA 立在海边小岛上，旁边有灯塔和一只戴贝雷帽、抱着相机的黑猫">',
          '<style>path{stroke-width:.7;stroke-linejoin:round}'
          '.b{animation:drop .5s cubic-bezier(.3,1.35,.6,1) backwards}'
@@ -190,7 +191,7 @@ def hero(mode):
          '.cl{animation:cloud 60s linear infinite alternate}@keyframes cloud{to{transform:translateX(130px)}}'
          '.g{animation:gull 9s ease-in-out infinite alternate}@keyframes gull{to{transform:translate(70px,-22px)}}'
          '@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>',
-         f'<defs><clipPath id="c"><rect width="{W}" height="{H}" rx="18"/></clipPath>'
+         f'<defs><clipPath id="c"><rect y="{TOP}" width="{W}" height="{SHOW}" rx="18"/></clipPath>'
          '<radialGradient id="glow"><stop stop-color="#ffb84d" stop-opacity=".42"/>'
          '<stop offset="1" stop-color="#ffb84d" stop-opacity="0"/></radialGradient>'
          '<linearGradient id="bl" x1="1" x2="0"><stop stop-color="#ffe9a8" stop-opacity=".6"/>'
@@ -209,14 +210,14 @@ def hero(mode):
             o.append(f'<path d="{d}" fill="{c}"/>')
     if night:
         for _ in range(95):
-            x, y, s = rnd.randrange(0, W, 4), rnd.randrange(8, HORIZON - 30, 4), rnd.choice((2, 2, 3, 4))
+            x, y, s = rnd.randrange(0, W, 4), rnd.randrange(80, HORIZON - 30, 4), rnd.choice((2, 2, 3, 4))
             tw = f' class="tw" style="animation-delay:-{rnd.random() * 4:.1f}s"' if rnd.random() < .4 else ''
             o.append(rect(x, y, s, s, rnd.choice(('#fff', '#cfe0ff', '#ffe9c4')), tw or f' opacity="{rnd.uniform(.35, .9):.2f}"'))
-        o.append(rect(640, 34, 56, 56, '#f3efdc') + rect(640, 34, 20, 20, '#d9d5c4') + rect(672, 58, 12, 12, '#d9d5c4')
-                 + rect(652, 70, 8, 8, '#d9d5c4'))
+        o.append(rect(630, 100, 56, 56, '#f3efdc') + rect(630, 100, 20, 20, '#d9d5c4') + rect(662, 124, 12, 12, '#d9d5c4')
+                 + rect(642, 136, 8, 8, '#d9d5c4'))
     else:
-        o.append(rect(622, 22, 84, 84, '#fff3b8', ' opacity=".45"') + rect(634, 34, 60, 60, '#ffe066') + rect(642, 42, 44, 44, '#fff0a3'))
-        for cx, cy, sc, delay in ((60, 66, 1, 0), (330, 128, .7, -22), (770, 52, .9, -40), (1060, 34, .75, -10)):
+        o.append(rect(612, 90, 84, 84, '#fff3b8', ' opacity=".45"') + rect(624, 102, 60, 60, '#ffe066') + rect(632, 110, 44, 44, '#fff0a3'))
+        for cx, cy, sc, delay in ((50, 112, 1, 0), (330, 172, .7, -22), (740, 96, .8, -40), (1110, 90, .7, -10)):
             q = 20 * sc
             blocks = [(1, 0, 5), (0, 1, 8), (2, 2, 9)]
             o.append(f'<g class="cl" style="animation-delay:{delay}s">'
@@ -239,10 +240,10 @@ def hero(mode):
 
     # 烟花（只在夜里）
     if night:
-        shows = [(150, 120, 104, '#64b5f6', '#d7ecff', 0), (400, 104, 86, '#ff8a5c', '#ffe0a3', 2.3),
-                 (520, 190, 58, '#81c784', '#e3ffd9', 4.4), (890, 74, 62, '#c79bff', '#f2e2ff', 6.1),
-                 (270, 214, 54, '#ffd34d', '#fff6cf', 7.4), (300, 70, 64, '#ff7f9f', '#ffe1e8', 5.2),
-                 (780, 130, 46, '#ffd34d', '#fff6cf', 1.4), (90, 226, 48, '#81c784', '#e3ffd9', 3.4)]
+        shows = [(150, 176, 84, '#64b5f6', '#d7ecff', 0), (400, 158, 68, '#ff8a5c', '#ffe0a3', 2.3),
+                 (520, 178, 52, '#81c784', '#e3ffd9', 4.4), (890, 128, 46, '#c79bff', '#f2e2ff', 6.1),
+                 (270, 214, 54, '#ffd34d', '#fff6cf', 7.4), (290, 150, 54, '#ff7f9f', '#ffe1e8', 5.2),
+                 (780, 140, 46, '#ffd34d', '#fff6cf', 1.4), (90, 226, 48, '#81c784', '#e3ffd9', 3.4)]
         for bx, by, rad, c1, c2, t in shows:
             o.append(f'<rect class="r" x="{bx - 2}" y="{by}" width="4" height="16" fill="{c2}" '
                      f'style="--h:{HORIZON + 60 - by}px;animation-delay:{t - .9:.1f}s"/>')

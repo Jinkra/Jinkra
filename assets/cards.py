@@ -33,28 +33,20 @@ def save(name, w, h, body, css='', gap=6):
 FLOAT = '.v path{stroke-width:.5;stroke-linejoin:round}.v{animation:f 3.6s ease-in-out infinite alternate}@keyframes f{from{transform:translateY(-3px)}to{transform:translateY(3px)}}'
 
 
-# ---------- 个人网站横幅 ----------
-def banner(mode):
-    w, h = 846, 332
-    b = [f'<defs><clipPath id="c"><path d="{box(0, 0, w, h, 5)}"/></clipPath>'
-         '<linearGradient id="s"><stop stop-color="#0b1c44" stop-opacity=".86"/><stop offset=".42" stop-color="#0b1c44" stop-opacity=".5"/>'
-         '<stop offset=".66" stop-color="#0b1c44" stop-opacity="0"/></linearGradient>'
-         '<radialGradient id="g"><stop stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs>',
-         f'<g clip-path="url(#c)">{image("site", 0, 0, w, h)}']
-    if mode == 'dark':
-        b.append(f'<rect width="{w}" height="{h}" fill="#0a1238" opacity=".5"/><circle class="l" cx="646" cy="41" r="120" fill="url(#g)"/>')
-    b.append(f'<rect width="{w}" height="{h}" fill="url(#s)"/>')
-    b.append(text(44, 78, 'JINKRA.SLATT.CN', 17, '#ffd98a', 700, ' letter-spacing="2.5"'))
-    b.append(text(42, 130, '来海边坐坐', 46, '#fff', 800))
-    b.append(text(44, 168, '跟着大连天气变化的像素海岸', 19, '#e3ecff'))
-    b.append(text(44, 196, '相册、音乐、项目和一只会换装的黑猫', 19, '#e3ecff'))
-    b.append('<g class="btn"><path d="M44 226h268v66H44z" fill="#0a1026"/><path d="M48 230h260v58H48z" fill="#f2643d"/>'
-             '<path d="M48 230h260v5H53v53h-5z" fill="#ff9a78"/><path d="M308 230v58H48v-6h254v-52z" fill="#b8401f"/>'
-             + text(72, 268, '进入个人网站', 25, '#fff', 800) +
-             '<path class="ar" d="M262 255h16v-8h5v4h5v4h5v8h-5v4h-5v4h-5v-8h-16z" fill="#fff"/></g></g>')
-    save(f'site-{mode}', w, h, ''.join(b),
-         '.ar{animation:a 1.2s steps(3) infinite alternate}@keyframes a{to{transform:translateX(6px)}}'
-         '.l{animation:l 3s ease-in-out infinite alternate}@keyframes l{from{opacity:.55}}', gap=0)
+# ---------- 个人网站入口 ----------
+def banner(name, w, h, scene, title, sub, btn):
+    """scene: 背景图 (x, y, 宽, 高)；title/sub/btn: (x, y, 字号)"""
+    bx, by, bs = btn
+    bw, bh = bs * 10, bs * 2.6
+    b = [f'<defs><clipPath id="c"><path d="{box(0, 0, w, h)}"/></clipPath><linearGradient id="s"><stop stop-color="#0b1c44" stop-opacity=".95"/>'
+         '<stop offset=".5" stop-color="#0b1c44" stop-opacity=".72"/><stop offset=".78" stop-color="#0b1c44" stop-opacity=".05"/></linearGradient></defs>',
+         f'<g clip-path="url(#c)">{image("site", *scene)}<rect width="{w}" height="{h}" fill="#0a1238" opacity=".18"/><rect width="{w}" height="{h}" fill="url(#s)"/></g>',
+         text(title[0], title[1], '一切尽展于热爱之疆', title[2], '#fff', 800), text(sub[0], sub[1], 'jinkra.slatt.cn', sub[2], '#ffd98a', 600, ' letter-spacing="1"'),
+         f'<path d="M{bx - 3} {by - 3}h{bw + 6}v{bh + 6:g}h-{bw + 6}z" fill="#0a1026"/><path d="M{bx} {by}h{bw}v{bh:g}h-{bw}z" fill="#f2643d"/>'
+         f'<path d="M{bx} {by}h{bw}v4H{bx + 4}v{bh - 4:g}h-4z" fill="#ff9a78"/><path d="M{bx + bw} {by}v{bh:g}H{bx}v-4h{bw - 4}V{by}z" fill="#b8401f"/>',
+         text(round(bx + bs * .9), round(by + bh / 2 + bs * .36), '进入个人网站', bs, '#fff', 800),
+         f'<g class="ar"><path transform="translate({bx + bs * 7.7:g} {by + bh / 2 - bs * .55:g}) scale({bs / 22:g})" d="M0 8h14V0h5v4h5v4h5v8h-5v4h-5v4h-5v-8H0z" fill="#fff"/></g>']
+    save(name, w, h, ''.join(b), '.ar{animation:a 1.2s steps(3) infinite alternate}@keyframes a{to{transform:translateX(5px)}}')
 
 
 # ---------- 小按钮 ----------
@@ -158,9 +150,27 @@ def shot(name, title, sub, mode):
          f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{t["bg"]}"/>{image(name, 0, 0, w, 230)}<rect y="230" width="{w}" height="2" fill="{t["line"]}"/></g>'
          + text(20, 262, title, 16, t['title'], 700) + text(400, 262, sub, 14, t['tag'], 600, ' text-anchor="end"'))
 
+# ---------- 朋友 ----------
+FRIENDS = [('slatt', 'SLATT Team', 'Minecraft 多元领域创作团队', 'slatt.cn', ('#12343c', '#bfe6e2')), ('paper', 'PaperServer', '纸服官方，MC 粉丝服务器', 'paperserver.cn', ('#5d3f73', '#ffe3c2')),
+           ('xiaoyu', '小雨の个人空间', '分享生活和技术的地方', 'xyqaq.cn', ('#171a45', '#b9c3ee')), ('xiaoke', '小柯作品站', '3D 建模', 'xiaoke.slatt.cn', ('#3b2752', '#ffdbe4'))]
+
+def friend(key, name, desc, host, skies, mode):
+    w, h, t = 420, 200, UI[mode]
+    shore = base64.b64encode((OUT / 'src' / f'shore-{key}.png').read_bytes()).decode()
+    save(f'friend-{key}-{mode}', w, h,
+         f'<defs><clipPath id="c"><path d="{box(2, 2, w - 4, h - 4)}"/></clipPath><clipPath id="a"><path d="{box(24, 92, 72, 72, 3)}"/></clipPath></defs>'
+         f'<path d="{box(0, 0, w, h)}" fill="{t["line"]}"/><g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{t["bg"]}"/>'
+         f'<rect width="{w}" height="118" fill="{skies[mode == "light"]}"/>'
+         f'<image class="px" href="data:image/png;base64,{shore}" x="0" y="-13" width="{w}" height="131.25" preserveAspectRatio="none"/></g>'
+         f'<path d="{box(20, 88, 80, 80, 3)}" fill="{t["bg"]}"/><path d="{box(24, 92, 72, 72, 3)}" fill="{t["slot"]}"/><g clip-path="url(#a)">{image(f"friend-{key}", 24, 92, 72, 72)}</g>'
+         + text(116, 148, name, 19, t['title'], 800) + text(116, 175, desc, 14, t['text']) + text(400, 148, host, 13, t['tag'], 600, ' text-anchor="end"'),
+         '.px{image-rendering:pixelated}')
+
+
 if __name__ == '__main__':
+    banner('site', 846, 116, (0, -8, 846, 332), (34, 54, 24), (35, 84, 16), (300, 32, 20))
+    banner('site-mobile', 420, 190, (-240, -10, 663, 260), (24, 52, 26), (25, 82, 16), (27, 112, 21))
     for mode in UI:
-        banner(mode)
         about(mode)
         for a in (('bilibili', '哔哩哔哩', '#fb7299'), ('douyin', '抖音', '#25c9c4'), ('mail', '发邮件', '#f2933d'), ('repos', '全部仓库', '#6cb84a')):
             button(*a, mode)
@@ -169,5 +179,7 @@ if __name__ == '__main__':
         for accent, group in MORE.items():
             for a in group:
                 chip(*a, accent, mode)
+        for a in FRIENDS:
+            friend(*a, mode)
         for a in SHOTS:
             shot(*a, mode)

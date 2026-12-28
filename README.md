@@ -2,10 +2,8 @@
 <a href="https://jinkra.slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="用方块搭成的 JINKRA 立在海边小岛上，旁边有灯塔和一只戴贝雷帽、抱着相机的黑猫"></picture></a>
 </p>
 
-<h3 align="center">一切尽展于热爱之疆</h3>
-
 <p align="center">
-<a href="https://jinkra.slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg"><img src="assets/site-light.svg" width="100%" alt="进入个人网站 jinkra.slatt.cn：跟着大连天气变化的像素海岸，有相册、音乐、项目和一只会换装的黑猫"></picture></a>
+<a href="https://jinkra.slatt.cn"><picture><source media="(max-width: 600px)" srcset="assets/site-mobile.svg"><img src="assets/site.svg" width="100%" alt="一切尽展于热爱之疆。进入个人网站 jinkra.slatt.cn"></picture></a>
 </p>
 
 <p align="center">
@@ -108,9 +106,12 @@
 
 ## 一起玩的朋友
 
-| [SLATT Team](https://slatt.cn) | [PaperServer](https://paperserver.cn) | [小雨の blog](https://xyqaq.cn/) | [小柯作品站](https://xiaoke.slatt.cn/) |
-| :---: | :---: | :---: | :---: |
-| Minecraft 创作团队 | 纸服官方，MC 粉丝服务器 | 小雨的主页 | 3D 建模 |
+<p align="center">
+<a href="https://slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-slatt-dark.svg"><img src="assets/friend-slatt-light.svg" alt="SLATT Team：Minecraft 多元领域创作团队"></picture></a>
+<a href="https://paperserver.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-paper-dark.svg"><img src="assets/friend-paper-light.svg" alt="PaperServer：纸服官方，MC 粉丝服务器"></picture></a>
+<a href="https://xyqaq.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-xiaoyu-dark.svg"><img src="assets/friend-xiaoyu-light.svg" alt="小雨の个人空间：分享生活和技术的地方"></picture></a>
+<a href="https://xiaoke.slatt.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-xiaoke-dark.svg"><img src="assets/friend-xiaoke-light.svg" alt="小柯作品站：3D 建模"></picture></a>
+</p>
 
 想合作或者聊聊，发邮件到 [jinkra@paperserver.cn](mailto:jinkra@paperserver.cn)，或者加 QQ `2838812459`。
 
