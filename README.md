@@ -1,218 +1,117 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1a1a1a,40:64b5f6,100:81c784&text=Jinkra&fontSize=80&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Developer%20%E2%80%A2%20Photographer%20%E2%80%A2%20Creator&descSize=22&descAlignY=55&descColor=b0b0b0" alt="header" />
+<a href="https://jinkra.slatt.cn">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="用方块搭成的 JINKRA 立在海边小岛上，旁边有灯塔、猫和相机">
+  </picture>
+</a>
 
-<!-- 打字动画效果 - 渐变彩色版本 -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Nunito&weight=800&size=36&duration=4000&pause=1500&color=64b5f6&center=true&vCenter=true&width=900&height=90&lines=%E4%B8%80%E5%88%87%E5%B0%BD%E5%B1%95%E4%BA%8E%E7%83%AD%E7%88%B1%E4%B9%8B%E7%96%86;%E5%9C%A8%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%88%9B%E6%84%8F%E9%97%B4%E7%82%B9%E7%87%83;%E6%89%93%E9%80%A0%E6%9C%89%E6%84%8F%E4%B9%89%E7%9A%84%E4%BD%9C%E5%93%81" alt="typing" />
+<h3>一切尽展于热爱之疆</h3>
 
-<br/>
-
-<!-- 社交媒体徽章 -->
-[![GitHub followers](https://img.shields.io/github/followers/jinkra?style=flat-square&logo=github&label=Followers&labelColor=64b5f6&color=81c784&link=https://github.com/jinkra)](https://github.com/jinkra)
-[![Profile Views](https://komarev.com/ghpvc/?username=jinkra&style=flat-square&color=64b5f6&label=Views)](https://github.com/jinkra)
-[![Website](https://img.shields.io/badge/Website-jinkra.slatt.cn-64b5f6?style=flat-square&logo=internet-explorer&link=https://jinkra.slatt.cn)](https://jinkra.slatt.cn)
-[![Email](https://img.shields.io/badge/Email-jinkra%40paperserver.cn-ff7043?style=flat-square&logo=gmail)](mailto:jinkra@paperserver.cn)
+[个人网站](https://jinkra.slatt.cn) &nbsp;·&nbsp; [哔哩哔哩](https://space.bilibili.com/490885496) &nbsp;·&nbsp; [抖音](https://www.douyin.com/user/MS4wLjABAAAAVrYsqwsJpY1b8cSRvV8iFSIjPEhvbpkf_X51kk2-jQU) &nbsp;·&nbsp; [邮箱](mailto:jinkra@paperserver.cn)
 
 </div>
 
----
+你好，我是 Jinkra，也叫金坷垃，住在大连。我写 Minecraft 插件和模组，搭群组服，也做 Windows 桌面工具。不写代码的时候，多半在拍照、听歌或者打游戏。
 
-## 关于我
+## 代表作品
 
-```typescript
-const jinkra = {
-  name: "Jinkra",
-  location: "大连",
-  identity: ["开发者", "摄影师", "创意工作者"],
-  passion: "一切尽展于热爱之疆",
-  interests: ["摄影", "音乐", "开发", "游戏"],
-  focus: ["系统设计", "Web 应用", "开源项目", "视觉创作"],
-  philosophy: "在技术深度和创意表达间找到平衡"
-};
-```
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-agent.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/XJ-Agent">小金同学</a></b><br>
+住在 Windows 桌面上的 Live2D 编程伙伴，把任务交给本机的 Codex 或 Claude Code。
+</td>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-toolbox.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/XJ-Toolbox">小金工具箱</a></b><br>
+开发、文本、媒体、文件、AI 和系统小工具装在一起，都在本机处理。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-downloader.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/XJ-Downloader">小金下载器</a></b><br>
+粘贴链接就能下载视频和音乐，默认选最高画质和音质，还能剪辑。
+</td>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-lyrics.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/XJ-DesktopLyrics">小金桌面歌词</a></b><br>
+自动跟随正在用的播放器，逐字填色，有 18 套主题。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-bingo.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/SLATT_Bingo">SLATT Bingo</a></b><br>
+Minecraft 组队宾果：同一张 5×5 卡牌，先连成一条线的队伍获胜。
+</td>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-firework.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/jinkra-firework">JinkraFireworks</a></b><br>
+在网页时间线上编排 Minecraft 烟花秀，到点自动燃放，第一发可以对准整点。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-shader.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/JinkraMineShader">JinkraMineShader</a></b><br>
+在 Blender 里加载 Minecraft 光影包，自动生成 EEVEE 环境和 PBR 材质。
+</td>
+<td width="50%" valign="top" align="center">
+<img src="assets/icon-devloop.svg" width="96" alt=""><br>
+<b><a href="https://github.com/Jinkra/Jinkra-MC-DevLoop">MC DevLoop</a></b><br>
+改完模组或插件代码，一条命令热重载进运行中的游戏，还能自动跑测试。
+</td>
+</tr>
+</table>
 
-<div align="center">
+<details>
+<summary><b>更多 Minecraft 插件和工具</b></summary>
+<br>
 
-| 当前打磨 | 热爱探索 | 主要方向 |
-| :---: | :---: | :---: |
-| 高质量的代码与体验 | 摄影 • 开源 • 创意技术 | 构建有意义的产品 |
-
-</div>
-
----
-
-## 技术栈
-
-<div align="center">
-
-### 编程语言
-![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-64b5f6?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-81c784?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ffd54f?style=for-the-badge&logo=javascript&logoColor=000)
-![Java](https://img.shields.io/badge/Java-ff7043?style=for-the-badge&logo=openjdk&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-b39ddb?style=for-the-badge&logo=rust&logoColor=white)
-
-### 前端开发
-![Vue](https://img.shields.io/badge/Vue-81c784?style=for-the-badge&logo=vue.js&logoColor=white)
-![React](https://img.shields.io/badge/React-64b5f6?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-64b5f6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-64b5f6?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### 后端与基础设施
-![Node.js](https://img.shields.io/badge/Node.js-81c784?style=for-the-badge&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-64b5f6?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-b39ddb?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-ff7043?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-81c784?style=for-the-badge&logo=mysql&logoColor=white)
-
-</div>
-
----
-
-##  主要方向
-
-<div align="center">
-
-| 后端系统 | Web 应用 | 开源项目 | 创意内容 |
-| :---: | :---: | :---: | :---: |
-| 构建高性能、可扩展的服务和 API，关注架构设计和代码质量 | 使用 Vue 和 React 开发用户友好的界面，遵循现代前端最佳实践 | 参与开源项目，推动技术创新和社区发展 | 摄影和多媒体创作，记录生活、探索视觉表达 |
-
-</div>
-
----
-
-##  GitHub 数据
-
-<div align="center">
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jinkra&theme=github_dark" alt="GitHub stats" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jinkra&theme=github_dark" alt="Repositories per language" />
-
-<br/>
-
-<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jinkra&theme=github_dark" alt="GitHub profile details" />
-
-</div>
-
----
-
-##  社区与合作
-
-<div align="center">
-
-### 友情链接
-
-| SLATT Team | PaperServer | 小雨のblog | 小柯作品站 |
-| :---: | :---: | :---: | :---: |
-| MC团队 | 纸服官方 | 小雨的主页 |  3D建模 |
-| [访问](https://slatt.cn) | [访问](https://paperserver.cn) | [访问](https://xyqaq.cn/) | [访问](https://xiaoke.slatt.cn/) |
-
-</div>
-
----
-
-##  联系方式
-
-<div align="center">
-
-### 快速联系
-
-[![Email](https://img.shields.io/badge/邮箱-jinkra%40paperserver.cn-ff7043?style=for-the-badge)](mailto:jinkra@paperserver.cn)
-[![QQ](https://img.shields.io/badge/QQ-2838812459-64b5f6?style=for-the-badge)](tencent://message/?uin=2838812459)
-[![Feishu](https://img.shields.io/badge/飞书-Jinkra-64b5f6?style=for-the-badge&logo=feishu)](https://jinkra.slatt.cn)
-
-### 社交平台
-
-[![GitHub](https://img.shields.io/badge/GitHub-@jinkra-333?style=for-the-badge&logo=github)](https://github.com/jinkra)
-[![BiliBili](https://img.shields.io/badge/Bilibili-Bilibili-ff7043?style=for-the-badge&logo=bilibili)](https://space.bilibili.com)
-[![Tiktok](https://img.shields.io/badge/Tiktok-抖音-ff0000?style=for-the-badge&logo=tiktok)](https://www.douyin.com/user/MS4wLjABAAAAVrYsqwsJpY1b8cSRvV8iFSIjPEhvbpkf_X51kk2-jQU?from_tab_name=main)
-
-### 个人主页
-
-[![Website](https://img.shields.io/badge/个人主页-jinkra.slatt.cn-64b5f6?style=for-the-badge)](https://jinkra.slatt.cn)
-
-</div>
-
----
-
-##  当前关注
-
-<div align="center">
-
-| 系统设计 | 开发者体验 | 开源贡献 | 视觉叙事 |
-| :---: | :---: | :---: | :---: |
-| 构建健壮、可扩展的架构 | 打造愉悦的开发工具和框架 | 参与有意义的项目 | 融合摄影与技术的表达方式 |
-
-</div>
-
----
-
-## 个人信念
-
-<div align="center">
-
-> 把喜欢的事情认真做好，每天进步一点点。
-
-> 在热爱中发现无限可能，在坚持中成就梦想。
-
-> 技术是工具，创意是灵魂，两者结合才能改变世界。
-
-> 不是所有的牺牲都值得，但所有的坚持都有意义。
-
-</div>
-
----
-
-##  项目与成就
-
-<details open>
-<summary><strong>点击展开我的主要项目和成就</strong></summary>
-
-### 上线项目
-- **SLATT Team** — Minecraft多元领域创作团队
-- **PaperServer** — 纸服社区-一个MC粉丝服务器
-- **多个资源中心和知识库体系** 
-- 多个前端和后端开发项目
-
-### 技术贡献
-- 参与开源生态建设
-- 撰写技术博客文章
-- 制作编程教程视频
-
-### 创意作品
-- 摄影作品集和视觉创作
-- 多媒体内容创作
-- 设计和视觉表达
+| 用途 | 项目 |
+| :--- | :--- |
+| 开服与开发 | [JMSL](https://github.com/Jinkra/JMSL) 一键部署群组服 · [ServerUpdateSync](https://github.com/Jinkra/Minecraft-ServerUpdateSync) 模组和材质同步 · [JinkraConsole](https://github.com/Jinkra/JinkraConsole) 本机程序给代理发命令 |
+| 群组服 | [JinkraChat](https://github.com/Jinkra/JinkraChat) 跨服聊天 · [JinkraLobby](https://github.com/Jinkra/JinkraLobby) 回大厅 · [JinkraOpen](https://github.com/Jinkra/JinkraOpen) 子服状态 NPC · [JinkraGate](https://github.com/Jinkra/JinkraGate) 定时开放 · [跨服数据同步](https://github.com/Jinkra/Jinkra-Cross-server-sync-plug-in) |
+| 性能与监控 | [JinkraTune](https://github.com/Jinkra/JinkraTune) 自动调节视距 · [JinkraLoad](https://github.com/Jinkra/JinkraLoad) 负载显示 · [JinkraTabSlim](https://github.com/Jinkra/JinkraTabSlim) 节省 TAB 带宽 · [JinkraSysInfo](https://github.com/Jinkra/JinkraSysInfo) 整机信息变量 |
+| 直播 | [Jinkra 弹幕姬](https://github.com/Jinkra/JinkraDanmaku) 把 B 站、抖音弹幕显示在聊天框里 |
+| 玩法与管理 | [JinkraMaps](https://github.com/Jinkra/JinkraMaps) Bingo 地图池 · [JinkraCreative](https://github.com/Jinkra/JinkraCreative) 创造服防护 · [JinkraPVPban](https://github.com/Jinkra/JinkraPVPban) PVP 管理 · [JinkraFilter](https://github.com/Jinkra/JinkraFilter) 聊天过滤 · [Jinkra VPN](https://github.com/Jinkra/Jinkra-VPN-management-plug-in) VPN 检测 · [JinkraLittleSkin](https://github.com/Jinkra/JinkraLittleSkin) 离线服皮肤 · [地形生成器](https://github.com/Jinkra/MinrcraftTerrainGenerator) |
 
 </details>
 
----
+<details>
+<summary><b>其他项目</b></summary>
+<br>
 
-## 特别感谢
+| 项目 | 做什么 |
+| :--- | :--- |
+| [AgeLens 适老镜](https://github.com/Jinkra/DuTeam-AgeLens) | 检查网站对老年人是否友好，整改后再复测（[在线演示](https://dtpl.slatt.cn)） |
+| [音效轮盘](https://github.com/Jinkra/Jinkra-Voiceover-Roulette) | 长按热键呼出轮盘，把音效送进游戏语音 |
+
+</details>
+
+## 快捷栏
 
 <div align="center">
 
-感谢以下项目和社区的支持与灵感：
+<p><img src="assets/hotbar.svg" width="100%" alt="快捷栏：Java、Kotlin、Python、JavaScript、TypeScript、Vue、Rust、C++、Linux"></p>
 
-- **GitHub** — 开源代码托管平台
-- **SLATT Team** — 多元社区
-- **PaperServer** — 合作伙伴
-- 所有贡献者和支持者
+背包里还有 React、Node.js、Tailwind CSS、MySQL、Redis、Docker、Nginx 和 Git
 
----
+</div>
 
-<br/>
+## 一起玩的朋友
 
-### 访问统计
+- [SLATT Team](https://slatt.cn)：Minecraft 创作团队
+- [PaperServer](https://paperserver.cn)：纸服官方，MC 粉丝服务器
+- [小雨の blog](https://xyqaq.cn/)：小雨的主页
+- [小柯作品站](https://xiaoke.slatt.cn/)：3D 建模
 
-![Profile Views](https://komarev.com/ghpvc/?username=jinkra&style=flat-square&color=64b5f6&label=Total%20Views)
+想合作或者聊聊，发邮件到 [jinkra@paperserver.cn](mailto:jinkra@paperserver.cn)，或者加 QQ `2838812459`。
 
-<br/>
-
-<p><strong>欢迎来到我的 GitHub！</strong></p>
-
-<p style="color: #888; font-size: 13px;">用心打磨 • 定期更新 • 持续学习</p>
-
-<sub>Made with passion by Jinkra · Last updated 2026 · Always improving</sub>
-
+<div align="center">
+<sub>切换 GitHub 的深浅色主题，岛上的白天和黑夜也会跟着换。</sub>
 </div>
