@@ -24,6 +24,12 @@
 
 <p align="center"><sub>小金同学是 Jinkra 原创的角色形象，未经授权请勿使用或改编。</sub></p>
 
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-heatmap-dark.svg"><img src="assets/title-heatmap-light.svg" alt="热力图"></picture></h2>
+
+<p align="center">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/heatmap-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/heatmap-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"><img src="assets/heatmap-light.svg" width="100%" alt="过去一年的 GitHub 贡献热力图：每个方块是一天，贡献越多方块越高"></picture>
+</p>
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-works-dark.svg"><img src="assets/title-works-light.svg" alt="代表作品"></picture></h2>
 
 <p align="center">

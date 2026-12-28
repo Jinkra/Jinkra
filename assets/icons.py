@@ -273,4 +273,13 @@ rrrrrrrrr
 ..rrrrr..
 ...rrr...
 ....r....
+heatmap:
+.......oo
+.......oo
+....yy.oo
+....yy.oo
+.nn.yy.oo
+.nn.yy.oo
+.nn.yy.oo
+bbbbbbbbb
 '''))

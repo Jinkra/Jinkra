@@ -150,7 +150,7 @@ def legend(mode):
 
 
 # ---------- 章节标题和页尾 ----------
-SECTIONS = [('about', '关于我', '#6cb84a'), ('works', '代表作品', '#4aa3ea'), ('shots', '持续更新', '#8f6be0'), ('repos', '全部项目', '#f2933d'),
+SECTIONS = [('about', '关于我', '#6cb84a'), ('heatmap', '热力图', '#f2a03d'), ('works', '代表作品', '#4aa3ea'), ('shots', '持续更新', '#8f6be0'), ('repos', '全部项目', '#f2933d'),
             ('tools', '快捷栏', '#25c9c4'), ('friends', '一起玩的朋友', '#e5533d')]
 def section(key, title, accent, mode):
     w, h, t = 66 + len(title) * 26, 48, UI[mode]
