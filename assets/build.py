@@ -521,14 +521,6 @@ def item(rows, u, ox, oy):
     v.ox, v.oy = ox - cx, oy - cy
     return ''.join(s for _, s in draw(v, cells, lambda m, side, *_: hexc([c * FACE[side] ** .8 * (1.1 if side == 't' else 1.06) for c in rgb(m)])))
 
-def icons():
-    for i, (name, rows) in enumerate(ICONS.items()):
-        (OUT / f'icon-{name}.svg').write_text(
-            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><style>path{stroke-width:.5;stroke-linejoin:round}'
-            f'g{{animation:f 3.6s ease-in-out -{i * .6:.1f}s infinite alternate}}@keyframes f{{from{{transform:translateY(-4px)}}to{{transform:translateY(4px)}}}}'
-            '@media(prefers-reduced-motion:reduce){g{animation:none}}</style>'
-            f'<g>{item(rows, 7, 60, 60)}</g></svg>', encoding='utf-8')
-
 def hotbar():
     s, pad, h = 108, 10, 140
     w = s * 9 + pad * 2
@@ -553,6 +545,6 @@ def hotbar():
 
 
 if __name__ == '__main__':
-    hero('dark'); hero('light'); icons(); hotbar()
+    hero('dark'); hero('light'); hotbar()
     for f in sorted(OUT.glob('*.svg')):
         print(f.name, f'{f.stat().st_size / 1024:.0f} KB')
