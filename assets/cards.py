@@ -97,7 +97,7 @@ WORKS = [
     ('toolbox', '小金工具箱', ['开发、文本、媒体、文件、', 'AI 和系统小工具装在一起，', '都在本机处理'], 'JavaScript', 'Windows', '#e5533d'),
     ('downloader', '小金下载器', ['粘贴链接就能下载视频和', '音乐，默认选最高画质和', '音质，还能剪辑'], 'JavaScript', 'Windows', '#4aa3ea'),
     ('lyrics', '小金桌面歌词', ['自动跟随正在用的播放器，', '逐字填色，有 18 套主题'], 'Python', 'Windows', '#8f6be0'),
-    ('bingo', 'SLATT Bingo', ['组队宾果：同一张 5×5', '卡牌，先连成一条线的', '队伍获胜'], 'Kotlin', 'MC 插件', '#e5533d'),
+    ('jmsl', 'JMSL', ['把子服放进文件夹，点一次', '就搭好整个群组服，还能', '定时开放、远程管理'], 'Java', 'Windows', '#f2933d'),
     ('firework', 'JinkraFireworks', ['在网页时间线上编排', '烟花秀，到点自动燃放，', '第一发可以对准整点'], 'Java', 'MC 插件', '#ffc83d'),
     ('shader', 'JinkraMineShader', ['在 Blender 里加载 MC', '光影包，自动生成 EEVEE', '环境和 PBR 材质'], 'Python', 'Blender 插件', '#8f6be0'),
     ('devloop', 'MC DevLoop', ['改完代码，一条命令热重载', '进运行中的游戏，还能自动', '跑测试'], 'Java', '开发工具', '#6cb84a'),
@@ -119,12 +119,12 @@ def work(i, icon, name, lines, lang, kind, accent, mode):
 
 # ---------- 全部项目 ----------
 MORE = {
-    '#f2933d': [('jmsl', 'JMSL', '一键部署整个群组服'), ('updatesync', 'ServerUpdateSync', '客户端和服务端资源同步'), ('danmaku', 'Jinkra 弹幕姬', '直播弹幕进 MC 聊天框')],
+    '#f2933d': [('updatesync', 'ServerUpdateSync', '客户端和服务端资源同步'), ('danmaku', 'Jinkra 弹幕姬', '直播弹幕进 MC 聊天框')],
     '#4aa3ea': [('chat', 'JinkraChat', '跨服聊天、私聊和头像'), ('lobby', 'JinkraLobby', '统一的回大厅指令'), ('open', 'JinkraOpen', 'NPC 显示子服状态并送服'),
                 ('gate', 'JinkraGate', '到开放时间才让玩家进'), ('sync', '跨服数据同步', '同步玩家数据，自动备份'), ('skin', 'JinkraLittleSkin', '离线服皮肤兜底')],
     '#6cb84a': [('tune', 'JinkraTune', '卡顿时自动降低视距'), ('load', 'JinkraLoad', '在 TAB 里显示服务器负载'), ('tabslim', 'JinkraTabSlim', '给 TAB 省带宽，自动分栏'),
                 ('sysinfo', 'JinkraSysInfo', '整机内存、时间和倒计时'), ('console', 'JinkraConsole', '本机程序给代理发命令'), ('vpn', 'Jinkra VPN', '识别用 VPN 进服的玩家')],
-    '#e5533d': [('maps', 'JinkraMaps', '提前生成 Bingo 地图'), ('creative', 'JinkraCreative', '创造服防火、防爆、限红石'), ('filter', 'JinkraFilter', '脏话打码，敏感词拦截'),
+    '#e5533d': [('bingo', 'SLATT Bingo', '组队宾果，先连成线获胜'), ('maps', 'JinkraMaps', '提前生成 Bingo 地图'), ('creative', 'JinkraCreative', '创造服防火、防爆、限红石'), ('filter', 'JinkraFilter', '脏话打码，敏感词拦截'),
                 ('pvpban', 'JinkraPVPban', 'PVP 管理'), ('terrain', '地形生成器', '调参数生成特殊地形')],
     '#8f6be0': [('agelens', 'AgeLens 适老镜', '网站适老化评审和整改'), ('roulette', '音效轮盘', '长按热键，把音效送进语音'), ('memory', 'claude-global-memory', 'Claude 全局设置和监控')],
 }
@@ -152,7 +152,7 @@ def shot(name, title, sub, mode):
 
 # ---------- 朋友 ----------
 FRIENDS = [('slatt', 'SLATT Team', 'Minecraft 多元领域创作团队', 'slatt.cn', ('#12343c', '#bfe6e2')), ('paper', 'PaperServer', '纸服官方，MC 粉丝服务器', 'paperserver.cn', ('#5d3f73', '#ffe3c2')),
-           ('xiaoyu', '小雨の个人空间', '分享生活和技术的地方', 'xyqaq.cn', ('#171a45', '#b9c3ee')), ('xiaoke', '小柯作品站', '3D 建模', 'xiaoke.slatt.cn', ('#3b2752', '#ffdbe4'))]
+           ('xiaoyu', '小雨の个人空间', '分享生活和技术的地方', 'xyqaq.cn', ('#171a45', '#b9c3ee')), ('xiaoke', '小柯作品站', '分享技术与作品的地方', 'xiaoke.slatt.cn', ('#3b2752', '#ffdbe4'))]
 
 def friend(key, name, desc, host, skies, mode):
     w, h, t = 420, 200, UI[mode]

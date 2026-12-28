@@ -366,18 +366,20 @@ gkknkkkkkkkkg
 gknkkwwwwkkkg
 gkkkkkkkkkkkg
 ggggggggggggg''',
-    'bingo': '''
-wwwwwwwwwww
-wrwgwgwgwgw
-wwwwwwwwwww
-wgwrwgwgwgw
-wwwwwwwwwww
-wgwgwrwgwgw
-wwwwwwwwwww
-wgwgwgwrwgw
-wwwwwwwwwww
-wgwgwgwgwrw
-wwwwwwwwwww''',
+    'jmsl': '''
+ggggggggggg
+gkkkkkkkkkg
+gknkykkwwkg
+gkkkkkkkkkg
+ggggggggggg
+gkkkkkkkkkg
+gknkykkwwkg
+gkkkkkkkkkg
+ggggggggggg
+gkkkkkkkkkg
+gknkbkkwwkg
+gkkkkkkkkkg
+ggggggggggg''',
     'toolbox': '''
 ....ggggg....
 ....g...g....

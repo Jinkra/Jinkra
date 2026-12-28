@@ -31,7 +31,7 @@
 <a href="https://github.com/Jinkra/XJ-Toolbox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-toolbox-dark.svg"><img src="assets/work-toolbox-light.svg" alt="小金工具箱：开发、文本、媒体、文件、AI 和系统小工具"></picture></a>
 <a href="https://github.com/Jinkra/XJ-Downloader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-downloader-dark.svg"><img src="assets/work-downloader-light.svg" alt="小金下载器：下载和剪辑视频与音乐"></picture></a>
 <a href="https://github.com/Jinkra/XJ-DesktopLyrics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-lyrics-dark.svg"><img src="assets/work-lyrics-light.svg" alt="小金桌面歌词：自动跟随播放器的逐字填色歌词"></picture></a>
-<a href="https://github.com/Jinkra/SLATT_Bingo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-bingo-dark.svg"><img src="assets/work-bingo-light.svg" alt="SLATT Bingo：Minecraft 组队宾果插件"></picture></a>
+<a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-jmsl-dark.svg"><img src="assets/work-jmsl-light.svg" alt="JMSL：一键部署整个 Minecraft 群组服"></picture></a>
 <a href="https://github.com/Jinkra/jinkra-firework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-firework-dark.svg"><img src="assets/work-firework-light.svg" alt="JinkraFireworks：在网页时间线上编排 Minecraft 烟花秀"></picture></a>
 <a href="https://github.com/Jinkra/JinkraMineShader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-shader-dark.svg"><img src="assets/work-shader-light.svg" alt="JinkraMineShader：在 Blender 里加载 Minecraft 光影包"></picture></a>
 <a href="https://github.com/Jinkra/Jinkra-MC-DevLoop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-devloop-dark.svg"><img src="assets/work-devloop-light.svg" alt="MC DevLoop：Minecraft 开发热重载和自动化测试"></picture></a>
@@ -51,7 +51,6 @@
 ### 开服与直播
 
 <p align="center">
-<a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-jmsl-dark.svg"><img src="assets/more-jmsl-light.svg" alt="JMSL：一键部署整个群组服"></picture></a>
 <a href="https://github.com/Jinkra/Minecraft-ServerUpdateSync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-updatesync-dark.svg"><img src="assets/more-updatesync-light.svg" alt="ServerUpdateSync：客户端和服务端资源同步"></picture></a>
 <a href="https://github.com/Jinkra/JinkraDanmaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-danmaku-dark.svg"><img src="assets/more-danmaku-light.svg" alt="Jinkra 弹幕姬：直播弹幕进 MC 聊天框"></picture></a>
 </p>
@@ -81,6 +80,7 @@
 ### 玩法与管理
 
 <p align="center">
+<a href="https://github.com/Jinkra/SLATT_Bingo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-bingo-dark.svg"><img src="assets/more-bingo-light.svg" alt="SLATT Bingo：Minecraft 组队宾果插件"></picture></a>
 <a href="https://github.com/Jinkra/JinkraMaps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-maps-dark.svg"><img src="assets/more-maps-light.svg" alt="JinkraMaps：提前生成 Bingo 地图"></picture></a>
 <a href="https://github.com/Jinkra/JinkraCreative"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-creative-dark.svg"><img src="assets/more-creative-light.svg" alt="JinkraCreative：创造服安全限制"></picture></a>
 <a href="https://github.com/Jinkra/JinkraFilter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-filter-dark.svg"><img src="assets/more-filter-light.svg" alt="JinkraFilter：脏话打码，敏感词拦截"></picture></a>
