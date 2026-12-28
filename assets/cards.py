@@ -1,6 +1,6 @@
 """生成网站横幅、按钮、项目卡片和图片卡：python3 assets/cards.py（只用标准库）"""
 import base64
-from build import ICONS, MAT, OUT, FACE, View, cat, draw, hexc, item, rgb, n
+from build import ICONS, OUT, View, draw, hexc, item, rgb, n
 
 FONT = '-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif'
 UI = {
@@ -68,34 +68,34 @@ def button(name, label, color, mode):
 
 # ---------- 关于我 ----------
 def about(mode):
-    w, h, t, night = 420, 236, UI[mode], mode == 'dark'
+    w, h, t, night = 420, 300, UI[mode], mode == 'dark'
     sky = ['#101a45', '#1b2a60', '#2b3c7a'] if night else ['#74c0f1', '#9bd3f6', '#c9e8fa']
     b = [f'<defs><clipPath id="c"><path d="{box(0, 0, w, h)}"/></clipPath></defs><g clip-path="url(#c)">']
-    b += [f'<rect y="{i * 58}" width="{w}" height="{h}" fill="{c}"/>' for i, c in enumerate(sky)]
+    b += [f'<rect y="{i * 72}" width="{w}" height="{h}" fill="{c}"/>' for i, c in enumerate(sky)]
     if night:
         b += [f'<rect class="tw" style="animation-delay:-{i * .7:.1f}s" x="{(i * 97) % 410}" y="{(i * 53) % 130 + 6}" width="3" height="3" fill="#fff"/>' for i in range(24)]
-        b.append('<path d="M330 28h40v40h-40z" fill="#f3efdc"/><path d="M330 28h14v14h-14zM354 48h9v9h-9z" fill="#d9d5c4"/>')
+        b.append('<path d="M28 28h36v36H28z" fill="#f3efdc"/><path d="M28 28h13v13H28zM49 46h8v8h-8z" fill="#d9d5c4"/>')
     else:
-        b.append('<path d="M330 28h40v40h-40z" fill="#ffe066"/><path d="M336 34h28v28h-28z" fill="#fff0a3"/>'
-                 '<path d="M28 46h64v12h26v12H46V58H28z" fill="#fff"/>')
-    b.append(f'<rect y="174" width="{w}" height="70" fill="{"#17305e" if night else "#3f9fd6"}"/>'
-             f'<path d="M0 204h{w}v40H0z" fill="{"#2f5a34" if night else "#7cbf4b"}"/><path d="M0 204h{w}v6H0z" fill="{"#46803f" if night else "#95d863"}"/>')
-    v = View(0, 0, 11)
-    cx, cy = v.at(4.5, 7, 2)
-    v.ox, v.oy = 210 - cx, 128 - cy
-    k = .8 if night else 1
-    art = ''.join(s for _, s in draw(v, cat(), lambda m, side, *_: hexc([c * FACE[side] ** .8 * (1 if m == 'eye' else k) for c in rgb(MAT[m])])))
-    b.append(f'<g class="cat">{art}</g></g>')
-    save(f'about-cat-{mode}', w, h, ''.join(b),
-         '.cat path{stroke-width:.6}.cat{transform-origin:210px 215px;animation:b 2.4s ease-in-out infinite alternate}@keyframes b{to{transform:scaleY(.975)}}'
+        b.append('<path d="M28 26h36v36H28z" fill="#ffe066"/><path d="M34 32h24v24H34z" fill="#fff0a3"/>'
+                 '<path d="M96 30h54v10h24v10h-60V40H96z" fill="#fff"/>')
+    b.append(f'<rect y="214" width="{w}" height="90" fill="{"#17305e" if night else "#3f9fd6"}"/>'
+             f'<path d="M0 262h{w}v40H0z" fill="{"#2f5a34" if night else "#7cbf4b"}"/><path d="M0 262h{w}v6H0z" fill="{"#46803f" if night else "#95d863"}"/>')
+    ink, soft = ('#f1f5fc', '#c3d0ea') if night else ('#13305c', '#28507f')
+    b.append(f'<g class="jin">{image("xiaojin", 212, 14, 151, 272)}</g></g>')
+    b += [text(28, 98, '角色设定', 14, soft, 700, ' letter-spacing="2"'), text(27, 136, '小金同学', 32, ink, 800),
+          text(28, 168, '冰蓝短发 · 金蓝异瞳', 15, soft, 600), text(28, 192, '熊猫帽衫 · 背带工装', 15, soft, 600)]
+    b += [f'<path d="M{28 + i * 26} 224h20v20h-20z" fill="{c}" stroke="#fff" stroke-opacity=".7"/>'
+          for i, c in enumerate(('#dff5ff', '#83ceff', '#ffc454', '#344e6b', '#111629'))]
+    save(f'about-xiaojin-{mode}', w, h, ''.join(b),
+         '.jin{animation:j 1.8s ease-in-out infinite alternate}@keyframes j{from{transform:translateY(-3px)}to{transform:translateY(3px)}}'
          '.tw{animation:tw 4s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}')
     rows = [('坐标', '大连', '#4aa3ea'), ('身份', '开发者、摄影师', '#f2643d'), ('在做', 'MC 插件、桌面工具', '#6cb84a'), ('喜欢', '摄影、音乐、开发、游戏', '#ffc83d')]
     b = [f'<path d="{box(0, 0, w, h)}" fill="{t["line"]}"/><path d="{box(2, 2, w - 4, h - 4)}" fill="{t["bg"]}"/>',
          text(28, 50, 'Jinkra', 27, t['title'], 800), text(118, 50, '金坷垃', 16, t['tag'], 600)]
     for i, (key, val, c) in enumerate(rows):
-        y = 70 + i * 38
-        b.append(f'<path d="M28 {y}h364v31H28z" fill="{t["slot"]}"/><path d="M28 {y}h5v31h-5z" fill="{c}"/>'
-                 + text(48, y + 21, key, 15, t['tag'], 700) + text(100, y + 21, val, 16, t['title'], 600))
+        y = 84 + i * 50
+        b.append(f'<path d="M28 {y}h364v40H28z" fill="{t["slot"]}"/><path d="M28 {y}h5v40h-5z" fill="{c}"/>'
+                 + text(48, y + 26, key, 15, t['tag'], 700) + text(100, y + 26, val, 17, t['title'], 600))
     save(f'about-info-{mode}', w, h, ''.join(b))
 
 
@@ -152,19 +152,11 @@ def chip(key, name, desc, accent, mode):
 # ---------- 图片卡 ----------
 SHOTS = [('shot-firework', '烟花秀网页编辑器', 'JinkraFireworks'), ('shot-danmaku', 'B 站和抖音弹幕同屏', 'Jinkra 弹幕姬'),
          ('shot-lyrics', '18 套歌词主题', '小金桌面歌词'), ('shot-jmsl', '群组服控制台', 'JMSL')]
-PHOTOS = [('photo-sunset', '日落时分的跨海大桥'), ('photo-harbor', '蓝调夜色与海面倒影'), ('photo-road', '高架桥上的金色车流'), ('photo-planet', '暮色中的城市星球')]
-
 def shot(name, title, sub, mode):
     w, h, t = 420, 282, UI[mode]
     save(f'{name}-{mode}', w, h, f'<defs><clipPath id="c"><path d="{box(2, 2, w - 4, h - 4)}"/></clipPath></defs><path d="{box(0, 0, w, h)}" fill="{t["line"]}"/>'
          f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{t["bg"]}"/>{image(name, 0, 0, w, 230)}<rect y="230" width="{w}" height="2" fill="{t["line"]}"/></g>'
          + text(20, 262, title, 16, t['title'], 700) + text(400, 262, sub, 14, t['tag'], 600, ' text-anchor="end"'))
-
-def photo(name, title):
-    w, h = 420, 250
-    save(name, w, h, f'<defs><clipPath id="c"><path d="{box(0, 0, w, h)}"/></clipPath><linearGradient id="s" x2="0" y2="1"><stop offset=".62" stop-opacity="0"/><stop offset="1" stop-opacity=".72"/></linearGradient></defs>'
-         f'<g clip-path="url(#c)">{image(name, 0, 0, w, h)}<rect width="{w}" height="{h}" fill="url(#s)"/></g>' + text(20, 230, title, 17, '#fff', 700))
-
 
 if __name__ == '__main__':
     for mode in UI:
@@ -179,5 +171,3 @@ if __name__ == '__main__':
                 chip(*a, accent, mode)
         for a in SHOTS:
             shot(*a, mode)
-    for a in PHOTOS:
-        photo(*a)

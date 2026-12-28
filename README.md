@@ -20,9 +20,11 @@
 你好，我是 Jinkra，也叫金坷垃，住在大连。我写 Minecraft 插件和模组，搭群组服，也做 Windows 桌面工具。不写代码的时候，多半在拍照、听歌或者打游戏。
 
 <p align="center">
-<a href="https://jinkra.slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-cat-dark.svg"><img src="assets/about-cat-light.svg" alt="戴绿色贝雷帽、抱着相机的方块黑猫"></picture></a>
+<a href="https://jinkra.slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-xiaojin-dark.svg"><img src="assets/about-xiaojin-light.svg" alt="角色设定，小金同学：冰蓝短发、金蓝异瞳、熊猫帽衫、背带工装"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-info-dark.svg"><img src="assets/about-info-light.svg" alt="坐标大连；开发者、摄影师；在做 MC 插件和桌面工具；喜欢摄影、音乐、开发和游戏"></picture>
 </p>
+
+<p align="center"><sub>小金同学是 Jinkra 原创的角色形象，未经授权请勿使用或改编。</sub></p>
 
 ## 代表作品
 
@@ -103,15 +105,6 @@
 </p>
 
 <p align="center">背包里还有 React、Node.js、Tailwind CSS、MySQL、Redis、Docker、Nginx 和 Git</p>
-
-## 镜头里的世界
-
-<p align="center">
-<a href="https://jinkra.slatt.cn"><img src="assets/photo-sunset.svg" alt="日落时分的跨海大桥"></a>
-<a href="https://jinkra.slatt.cn"><img src="assets/photo-harbor.svg" alt="蓝调夜色与海面倒影"></a>
-<a href="https://jinkra.slatt.cn"><img src="assets/photo-road.svg" alt="高架桥上的金色车流"></a>
-<a href="https://jinkra.slatt.cn"><img src="assets/photo-planet.svg" alt="暮色中的城市星球"></a>
-</p>
 
 ## 一起玩的朋友
 
