@@ -15,7 +15,7 @@
 
 ## 关于我
 
-你好，我是 Jinkra，也叫金坷垃，住在大连。我写 Minecraft 插件和模组，搭群组服，也做 Windows 桌面工具。不写代码的时候，多半在拍照、听歌或者打游戏。
+你好，我是 Jinkra，也叫金坷垃，坐标大连。现在在做 Minecraft 插件和模组开发，服务器运维，也做 Windows 桌面工具。不写代码的时候，多半在拍照、听歌或者打游戏。
 
 <p align="center">
 <a href="https://jinkra.slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-xiaojin-dark.svg"><img src="assets/about-xiaojin-light.svg" alt="角色设定，小金同学：冰蓝短发、金蓝异瞳、熊猫帽衫、背带工装"></picture></a>
