@@ -1,5 +1,5 @@
 """生成主页用到的全部 SVG：python3 assets/build.py（只用标准库）"""
-import math, random
+import math, random, re
 from pathlib import Path
 
 OUT = Path(__file__).parent
@@ -66,7 +66,8 @@ FONT = {'J': '..### ...#. ...#. ...#. ...#. #..#. .##..',
         'A': '.###. #...# #...# ##### #...# #...# #...#'}
 MAT = {'grass': '#7cbf4b', 'dirt': '#9a6b43', 'sand': '#ecd9a0', 'stone': '#9aa0a6', 'log': '#7a5533',
        'leaf': '#4f9a3f', 'white': '#f4f1ea', 'red': '#d9483b', 'dark': '#39414f', 'glass': '#ffe9a8',
-       'black': '#2b2d36', 'pink': '#f0a0a0', 'eye': '#3d4a2a', 'fur': '#f0a050', 'steel': '#69707d', 'lens': '#7fd0ff',
+       'black': '#34353f', 'pink': '#c98a8a', 'eye': '#ffd21f', 'beret': '#1f9a70', 'scarf': '#ea5a2c',
+       'cream': '#efe3c8', 'camblue': '#2f86c0',
        'letter': '#f2643d', 'flower': '#ffd34d', 'path': '#cdb88a'}
 FACE = {'t': 1.0, 'f': .86, 'l': .66}
 
@@ -121,32 +122,24 @@ def sprite(rows, legend, z=0, depth=1):
             for x, ch in enumerate(row) if ch != '.' for d in range(depth)}
 
 def cat():
-    k = {'b': 'fur', 'w': 'white', 'e': 'eye', 'p': 'pink'}
-    body = sprite(['.bbbb.', '.bbbb.', '.bbbb.', 'bbwwbb', 'bbwwbb'], k, 0, 3)
-    head = sprite(['b....b', 'bbbbbb', 'bebbeb', 'bbppbb', '.wwww.'], k, 2, 3)
-    head = {(x, y + 4, z): m for (x, y, z), m in head.items()}
-    for x in (0, 5):                                                   # 耳朵只留一层
-        for z in (3, 4):
-            head.pop((x, 8, z), None)
-    return body | head
-
-def camera():
+    """头像里的黑猫：绿贝雷帽、橙红围巾，双手抱着相机"""
     cells = {}
-    for x, z in ((0, 3), (5, 3), (2, 0)):
-        for y in range(6):
-            cells[x, y, z] = 'steel'
-    for x in range(-1, 7):
-        for y in range(6, 11):
-            for z in range(0, 3):
-                cells[x, y, z] = 'black' if y != 9 else 'steel'
-    for x in range(1, 5):
-        for y in range(6, 10):
-            cells[x, y, 3] = 'dark'
-    for x in (2, 3):
-        for y in (7, 8):
-            cells[x, y, 4] = 'lens'
-    for x in (2, 3, 4):
-        cells[x, 11, 1] = 'black'
+    def box(m, xs, ys, zs):
+        cells.update({(x, y, z): m for x in range(*xs) for y in range(*ys) for z in range(*zs)})
+    box('black', (1, 8), (0, 6), (0, 4))                               # 身体和脚
+    box('black', (1, 3), (0, 1), (4, 6)); box('black', (6, 8), (0, 1), (4, 6))
+    box('black', (0, 9), (7, 13), (0, 5))                              # 头
+    box('scarf', (1, 8), (6, 7), (0, 5)); box('scarf', (7, 10), (5, 7), (4, 5)); box('scarf', (8, 9), (4, 5), (4, 5))
+    for x in (1, 6):                                                   # 眼睛
+        box('eye', (x, x + 2), (9, 11), (4, 5))
+    cells[4, 8, 4] = 'pink'
+    box('black', (0, 2), (13, 14), (1, 3)); box('black', (0, 1), (14, 15), (1, 3))
+    box('black', (8, 9), (13, 15), (1, 3))
+    box('beret', (3, 7), (13, 14), (0, 5)); box('beret', (2, 8), (14, 15), (0, 5))    # 窄帽圈，宽帽顶
+    box('beret', (3, 7), (14, 15), (5, 6)); box('beret', (4, 5), (15, 16), (2, 3))
+    box('cream', (2, 7), (2, 6), (4, 6)); box('camblue', (2, 3), (2, 4), (4, 6))   # 相机
+    box('red', (3, 6), (2, 5), (6, 7)); cells[4, 3, 6] = 'dark'
+    box('black', (1, 2), (2, 4), (4, 6)); box('black', (7, 8), (2, 4), (4, 6))
     return cells
 
 THEME = {
@@ -168,7 +161,7 @@ def hero(mode):
         if m == 'letter':                                              # 夜里字母点亮
             lit = rgb('#ffc65c') if (x * 3 + y * 5 + z) % 7 else rgb('#ffdc8c')
             return hexc([c * {'t': 1.06, 'f': 1, 'l': .74}[side] for c in lit])
-        if m == 'glass':
+        if m in ('glass', 'eye'):
             return hexc([c * (.8 + .2 * f) for c in rgb('#ffe08a')])
         amb = [c * f * k for c, k in zip(base, (.30, .37, .58))]
         if side != 'l':
@@ -178,7 +171,7 @@ def hero(mode):
         return hexc(amb)
 
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" '
-         f'aria-label="用方块搭成的 JINKRA 立在海边小岛上，旁边有灯塔、猫和相机">',
+         f'aria-label="用方块搭成的 JINKRA 立在海边小岛上，旁边有灯塔和一只戴贝雷帽、抱着相机的黑猫">',
          '<style>path{stroke-width:.7;stroke-linejoin:round}'
          '.b{animation:drop .5s cubic-bezier(.3,1.35,.6,1) backwards}'
          '@keyframes drop{from{transform:translateY(-190px);opacity:0}45%{opacity:1}}'
@@ -290,16 +283,17 @@ def hero(mode):
         o.append(f'<ellipse cx="{n(cx)}" cy="{n(cy)}" rx="560" ry="190" fill="url(#glow)" transform="rotate(-8 {n(cx)} {n(cy)})"/>')
     o += front
 
-    # 猫和三脚架相机：用更小的方块
-    def mini(cells, x, z, k):
-        px, py = v.at(x, 0, z)
-        lit = lambda m, side, *_: color(m, side, 16, 0, 2 if side != 'l' else 6)
-        return ''.join(s for _, s in draw(View(px, py, v.u), cells, lit, k))
-    px, py = v.at(24, 0, 4.6)
-    tail = color('fur', 'f', 16, 0, 3)
-    o.append(f'<g class="tail">{rect(px + 31, py - 18, 6, 14, tail)}{rect(px + 35, py - 26, 6, 11, tail)}</g>')
-    o.append(mini(cat(), 24, 4.6, .27))
-    o.append(mini(camera(), 28, 4.2, .24))
+    # 猫：用更小的方块；夜里先垫一层亮边，免得黑猫融进背景
+    k, (px, py) = .3, v.at(30.3, 0, 5.2)
+    lit = lambda m, side, *_: color(m, side, 16, 0, 2)
+    body = ''.join(s for _, s in draw(View(px, py, v.u), cat(), lit, k))
+    fur = color('black', 'f', 16, 0, 2)
+    rim = 'stroke="#ffd98a" fill="#ffd98a" style="stroke-width:4"'
+    tail = 'M{0} {1}h12v-14h6v20h-18z'.format(n(px + 56), n(py - 15))
+    if night:
+        shape = ''.join(re.findall(r' d="([^"]+)"', body))
+        o.append(f'<path class="tail" d="{tail}" {rim}/><path d="{shape}" {rim}/>')
+    o.append(f'<path class="tail" d="{tail}" fill="{fur}"/>{body}')
 
     if night:                                                          # 灯塔光束
         lx, ly = v.at(42.5, 7.5, .5)

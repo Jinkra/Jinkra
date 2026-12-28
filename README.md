@@ -3,7 +3,7 @@
 <a href="https://jinkra.slatt.cn">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="用方块搭成的 JINKRA 立在海边小岛上，旁边有灯塔、猫和相机">
+    <img src="assets/hero-light.svg" width="100%" alt="用方块搭成的 JINKRA 立在海边小岛上，旁边有灯塔和一只戴贝雷帽、抱着相机的黑猫">
   </picture>
 </a>
 
