@@ -110,7 +110,7 @@
 <a href="https://slatt.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-slatt-dark.svg"><img src="assets/friend-slatt-light.svg" alt="SLATT Team：Minecraft 多元领域创作团队"></picture></a>
 <a href="https://paperserver.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-paper-dark.svg"><img src="assets/friend-paper-light.svg" alt="PaperServer：纸服官方，MC 粉丝服务器"></picture></a>
 <a href="https://xyqaq.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-xiaoyu-dark.svg"><img src="assets/friend-xiaoyu-light.svg" alt="小雨の个人空间：分享生活和技术的地方"></picture></a>
-<a href="https://xiaoke.slatt.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-xiaoke-dark.svg"><img src="assets/friend-xiaoke-light.svg" alt="小柯作品站：3D 建模"></picture></a>
+<a href="https://xiaoke.slatt.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friend-xiaoke-dark.svg"><img src="assets/friend-xiaoke-light.svg" alt="小柯作品站：分享技术与作品的地方"></picture></a>
 </p>
 
 想合作或者聊聊，发邮件到 [jinkra@paperserver.cn](mailto:jinkra@paperserver.cn)，或者加 QQ `2838812459`。
