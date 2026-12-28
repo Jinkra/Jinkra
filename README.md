@@ -40,10 +40,10 @@
 ## 实机画面
 
 <p align="center">
+<a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-jmsl-dark.svg"><img src="assets/shot-jmsl-light.svg" alt="JMSL：把子服放进文件夹，点一次，群组服就搭好了"></picture></a>
 <a href="https://github.com/Jinkra/jinkra-firework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-firework-dark.svg"><img src="assets/shot-firework-light.svg" alt="JinkraFireworks 的烟花秀网页编辑器"></picture></a>
-<a href="https://github.com/Jinkra/JinkraDanmaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-danmaku-dark.svg"><img src="assets/shot-danmaku-light.svg" alt="Jinkra 弹幕姬在游戏里同屏显示 B 站和抖音弹幕"></picture></a>
-<a href="https://github.com/Jinkra/XJ-DesktopLyrics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-lyrics-dark.svg"><img src="assets/shot-lyrics-light.svg" alt="小金桌面歌词的主题设置"></picture></a>
-<a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-jmsl-dark.svg"><img src="assets/shot-jmsl-light.svg" alt="JMSL 的群组服控制台"></picture></a>
+<a href="https://github.com/Jinkra/JinkraDanmaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-danmaku-dark.svg"><img src="assets/shot-danmaku-light.svg" alt="Jinkra 弹幕姬在游戏里的弹幕样式设置"></picture></a>
+<a href="https://github.com/Jinkra/JinkraMineShader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-shader-dark.svg"><img src="assets/shot-shader-light.svg" alt="JinkraMineShader 在 Blender 里渲染的白天场景"></picture></a>
 </p>
 
 ## 全部项目

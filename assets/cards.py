@@ -99,8 +99,8 @@ WORKS = [
     ('lyrics', '小金桌面歌词', ['自动跟随正在用的播放器，', '逐字填色，有 18 套主题'], 'Python', 'Windows', '#8f6be0'),
     ('jmsl', 'JMSL', ['把子服放进文件夹，点一次', '就搭好整个群组服，还能', '定时开放、远程管理'], 'Java', 'Windows', '#f2933d'),
     ('firework', 'JinkraFireworks', ['在网页时间线上编排', '烟花秀，到点自动燃放，', '第一发可以对准整点'], 'Java', 'MC 插件', '#ffc83d'),
-    ('shader', 'JinkraMineShader', ['在 Blender 里加载 MC', '光影包，自动生成 EEVEE', '环境和 PBR 材质'], 'Python', 'Blender 插件', '#8f6be0'),
-    ('devloop', 'MC DevLoop', ['改完代码，一条命令热重载', '进运行中的游戏，还能自动', '跑测试'], 'Java', '开发工具', '#6cb84a'),
+    ('shader', 'JinkraMineShader', ['在 Blender 里加载 MC', '光影包，一键套上天空、', '阳光、雾和水面'], 'Python', 'Blender 插件', '#8f6be0'),
+    ('devloop', 'MC DevLoop', ['双击就能启动，改完代码', '直接热重载进游戏，还能', '自动跑测试'], 'Java', '开发工具', '#6cb84a'),
 ]
 
 def work(i, icon, name, lines, lang, kind, accent, mode):
@@ -142,8 +142,8 @@ def chip(key, name, desc, accent, mode):
 
 
 # ---------- 图片卡 ----------
-SHOTS = [('shot-firework', '烟花秀网页编辑器', 'JinkraFireworks'), ('shot-danmaku', 'B 站和抖音弹幕同屏', 'Jinkra 弹幕姬'),
-         ('shot-lyrics', '18 套歌词主题', '小金桌面歌词'), ('shot-jmsl', '群组服控制台', 'JMSL')]
+SHOTS = [('shot-jmsl', '一键部署群组服', 'JMSL'), ('shot-firework', '烟花秀网页编辑器', 'JinkraFireworks'),
+         ('shot-danmaku', '游戏内弹幕样式设置', 'Jinkra 弹幕姬'), ('shot-shader', 'Blender 里的光影效果', 'JinkraMineShader')]
 def shot(name, title, sub, mode):
     w, h, t = 420, 282, UI[mode]
     save(f'{name}-{mode}', w, h, f'<defs><clipPath id="c"><path d="{box(2, 2, w - 4, h - 4)}"/></clipPath></defs><path d="{box(0, 0, w, h)}" fill="{t["line"]}"/>'
