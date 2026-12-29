@@ -46,7 +46,7 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-shots-dark.svg"><img src="assets/title-shots-light.svg" alt="持续更新"></picture></h2>
 
 <p align="center">
-<a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-jmsl-dark.svg"><img src="assets/shot-jmsl-light.svg" alt="JMSL：把子服放进文件夹，点一次，群组服就搭好了"></picture></a>
+<a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-jmsl-hero-dark.svg"><img src="assets/shot-jmsl-hero-light.svg" alt="JMSL：把子服放进文件夹，点一次，群组服就搭好了"></picture></a>
 <a href="https://github.com/Jinkra/jinkra-firework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-firework-dark.svg"><img src="assets/shot-firework-light.svg" alt="JinkraFireworks：在时间线上编排一场烟花秀"></picture></a>
 <a href="https://github.com/Jinkra/JinkraDanmaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-danmaku-dark.svg"><img src="assets/shot-danmaku-light.svg" alt="Jinkra 弹幕姬：边玩边看，直播弹幕进游戏"></picture></a>
 <a href="https://github.com/Jinkra/JinkraMineShader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-shader-dark.svg"><img src="assets/shot-shader-light.svg" alt="JinkraMineShader：把 MC 光影包搬进 Blender"></picture></a>

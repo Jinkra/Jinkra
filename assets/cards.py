@@ -176,7 +176,7 @@ def footer(mode):
 
 
 # ---------- 图片卡 ----------
-SHOTS = [('shot-jmsl', '一键部署群组服', 'JMSL'), ('shot-firework', '编排 MC 烟花秀', 'JinkraFireworks'),
+SHOTS = [('shot-jmsl-hero', '一键部署群组服', 'JMSL'), ('shot-firework', '编排 MC 烟花秀', 'JinkraFireworks'),
          ('shot-danmaku', '直播弹幕进游戏', 'Jinkra 弹幕姬'), ('shot-shader', 'Blender 加载光影包', 'JinkraMineShader')]
 def shot(name, title, sub, mode):
     w, h, t = 420, 282, UI[mode]
