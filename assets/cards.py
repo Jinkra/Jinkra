@@ -177,7 +177,7 @@ def footer(mode):
 
 # ---------- 图片卡 ----------
 SHOTS = [('shot-jmsl-hero', '一键部署群组服', 'JMSL'), ('shot-firework', '编排 MC 烟花秀', 'JinkraFireworks'),
-         ('shot-danmaku', '直播弹幕进游戏', 'Jinkra 弹幕姬'), ('shot-shader', 'Blender 加载光影包', 'JinkraMineShader')]
+         ('shot-downloader', '视频音乐一键下载', '小金下载器'), ('shot-shader', 'Blender 加载光影包', 'JinkraMineShader')]
 def shot(name, title, sub, mode):
     w, h, t = 420, 282, UI[mode]
     save(f'{name}-{mode}', w, h, f'<defs><clipPath id="c"><path d="{box(2, 2, w - 4, h - 4)}"/></clipPath></defs><path d="{box(0, 0, w, h)}" fill="{t["line"]}"/>'
