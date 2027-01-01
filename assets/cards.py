@@ -1,5 +1,5 @@
 """生成网站横幅、按钮、项目卡片和图片卡：python3 assets/cards.py（只用标准库）"""
-import base64
+import base64, json
 from build import ICONS, OUT, item
 from icons import ICONS as SMALL
 
@@ -176,13 +176,21 @@ def footer(mode):
 
 
 # ---------- 图片卡 ----------
-SHOTS = [('shot-jmsl-hero', '一键部署群组服', 'JMSL'), ('shot-firework', '编排 MC 烟花秀', 'JinkraFireworks'),
-         ('shot-downloader', '视频音乐一键下载', '小金下载器'), ('shot-shader', 'Blender 加载光影包', 'JinkraMineShader')]
-def shot(name, title, sub, mode):
+# (图片名, 标题, 项目名, 仓库)，star 数在 src/stars.json，由 stars.py 每天更新
+SHOTS = [('shot-jmsl-hero', '一键部署群组服', 'JMSL', 'JMSL'), ('shot-downloader', '视频音乐一键下载', 'XJ Downloader', 'XJ-Downloader'),
+         ('shot-firework', '编排 MC 烟花秀', 'JinkraFireworks', 'jinkra-firework'), ('shot-shader', 'Blender 加载光影包', 'JinkraMineShader', 'JinkraMineShader')]
+STAR = 'M8 .8l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.2l-4.5 2.4.9-5L.8 6.1l5-.7z'
+def shot(name, title, sub, repo, mode):
     w, h, t = 420, 282, UI[mode]
+    stars = json.loads((OUT / 'src' / 'stars.json').read_text())[repo]
+    label = str(stars) if stars < 1000 else f'{stars / 1000:.1f}k'
+    cw = 36 + len(label) * 9
+    cx, gold = w - 16 - cw, ('#ffc83d' if mode == 'dark' else '#e09a00')
     save(f'{name}-{mode}', w, h, f'<defs><clipPath id="c"><path d="{box(2, 2, w - 4, h - 4)}"/></clipPath></defs><path d="{box(0, 0, w, h)}" fill="{t["line"]}"/>'
          f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{t["bg"]}"/>{image(name, 0, 0, w, 230)}<rect y="230" width="{w}" height="2" fill="{t["line"]}"/></g>'
-         + text(20, 262, title, 16, t['title'], 700) + text(400, 262, sub, 14, t['tag'], 600, ' text-anchor="end"'))
+         f'<path d="{box(cx, 244, cw, 26, 2)}" fill="{t["slot"]}"/><path transform="translate({cx + 9} 249)" d="{STAR}" fill="{gold}"/>'
+         + text(20, 262, title, 16, t['title'], 700) + text(cx - 10, 262, sub, 14, t['tag'], 600, ' text-anchor="end"')
+         + text(cx + 29, 262, label, 14, t['title'], 700))
 
 # ---------- 朋友 ----------
 FRIENDS = [('slatt', 'SLATT Team', 'Minecraft 多元领域创作团队', 'slatt.cn', ('#12343c', '#bfe6e2')), ('paper', 'PaperServer', '纸服官方，MC 粉丝服务器', 'paperserver.cn', ('#5d3f73', '#ffe3c2')),

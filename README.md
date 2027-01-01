@@ -47,8 +47,8 @@
 
 <p align="center">
 <a href="https://github.com/Jinkra/JMSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-jmsl-hero-dark.svg"><img src="assets/shot-jmsl-hero-light.svg" alt="JMSL：把子服放进文件夹，点一次，群组服就搭好了"></picture></a>
-<a href="https://github.com/Jinkra/jinkra-firework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-firework-dark.svg"><img src="assets/shot-firework-light.svg" alt="JinkraFireworks：在时间线上编排一场烟花秀"></picture></a>
 <a href="https://github.com/Jinkra/XJ-Downloader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-downloader-dark.svg"><img src="assets/shot-downloader-light.svg" alt="小金下载器：贴上链接，视频和音乐都收下"></picture></a>
+<a href="https://github.com/Jinkra/jinkra-firework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-firework-dark.svg"><img src="assets/shot-firework-light.svg" alt="JinkraFireworks：在时间线上编排一场烟花秀"></picture></a>
 <a href="https://github.com/Jinkra/JinkraMineShader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-shader-dark.svg"><img src="assets/shot-shader-light.svg" alt="JinkraMineShader：把 MC 光影包搬进 Blender"></picture></a>
 </p>
 
